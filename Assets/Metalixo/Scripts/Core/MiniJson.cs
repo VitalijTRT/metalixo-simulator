@@ -10,6 +10,9 @@ namespace Metalixo
         public static object Parse(string s) { int i = 0; return Value(s, ref i); }
         public static Dictionary<string, object> Obj(string s) => Parse(s) as Dictionary<string, object>;
         public static float F(object o, float def = 0) => o is double d ? (float)d : o is bool b ? (b ? 1 : 0) : def;
+        /// <summary>Whole numbers go through here: a float keeps only 24 bits, and offsets in the workshop file are bigger than that.</summary>
+        public static int I(object o, int def = 0) => o is double d ? (int)d : def;
+        public static int I(this Dictionary<string, object> d, string k, int def = 0) => d.TryGetValue(k, out var v) ? I(v, def) : def;
         public static string S(object o) => o as string ?? "";
         public static float F(this Dictionary<string, object> d, string k, float def = 0) => d.TryGetValue(k, out var v) ? F(v, def) : def;
         public static string S(this Dictionary<string, object> d, string k) => d.TryGetValue(k, out var v) ? S(v) : "";
