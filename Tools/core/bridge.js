@@ -82,7 +82,7 @@ var colorOf = (el, root) => { let c = el.style._v.color; if (c) return c; if (el
 var rich = (el, root) => { let r = ""; for (let c of el.childNodes) { if (c.nodeType === 3) { r += esc(c._s); continue; } if (c.style._v.display === "none") continue; if (c.tag === "br") { r += "\n"; continue; } let s = rich(c, root); if (!s) continue; let k = colorOf(c, root); c.tag === "b" || (c.tag === "i" && root._c.includes("q")) ? (s = `<b>${s}</b>`) : c.tag === "u" ? (s = `<u>${s}</u>`) : c.tag === "small" ? (s = `<size=85%>${s}</size>`) : c.tag === "i" && (s = `<i>${s}</i>`); k && (s = `<color=${k}>${s}</color>`); /[>\w\u0400-\u04ff.!?,»]$/.test(r) && !/^\s/.test(s) && r && (r += " "); r += s; let nx = c.parentNode.childNodes[c.parentNode.childNodes.indexOf(c) + 1]; nx && nx.nodeType === 3 && /^[\w\u0400-\u04ff«]/.test(nx._s) && (r += " "); } return r; };
 var node = (el) => {
   if (el.nodeType === 3) { let s = el._s.trim(); return s ? { t: "#", x: esc(s) } : null; }
-  if (el.tag === "style" || el.tag === "script") return null;
+  if (el.tag === "style" || el.tag === "script" || (el.tag === "label" && el.style._v.display === "none")) return null;
   let o = { i: el.id_, t: el.tag, c: el._c.join(" ") }, s = el.style.cssText; MX.els.set(el.id_, el); s && (o.s = s); el.disabled && (o.d = 1);
   if (el.tag === "svg") { o.v = `<svg ${Object.keys(el._a).map((k) => `${k}="${el._a[k]}"`).join(" ")}>${el._raw}</svg>`; return o; }
   if (el.tag === "input") { o.y = el._a.type || "text"; o.v = o.y === "checkbox" ? (el.checked ? "1" : "") : el.value; for (let k of ["min", "max", "step"]) k in el._a && (o[k] = +el._a[k]); return o; }
@@ -123,6 +123,9 @@ MX.cmd = {
   radio: (s) => { let r = MX.app.radio; if (r.on) { r.status = s; r.onChange && r.onChange(); s === "error" && r._retry(); } },
   cam: (id) => MX.app.goto(id),
   exitPress: () => MX.app.exitPress(),
+  // one button at the press: take a blank when the table is empty, measure and unload when the part is finished
+  piece: () => { let p = MX.app.pressPanel; if (!p.open) return; for (let a of ["take", "measure"]) { let b = p.el.querySelector(`[data-a=${a}]`); if (!b || b.disabled) continue; let m = MX.app.machine; if (a === "measure" && m.piece.bends.length < m.prog.steps.length) { MX.app.panels.toast("Ещё не все гибы сделаны. Снять деталь раньше можно на пульте."); return; } p.h[a](); return; } },
+  gym: () => MX.fire("keydown", KEY("KeyC")),
   dev: (code) => { new Function("E", "MX", code)(MX.app, MX); },
 };
 // ---- one step ----
@@ -148,7 +151,7 @@ MX.snap = () => {
   let E = MX.app, g = E.state, m = E.machine, f = E.forklift, d = E.drive, k = E.cat, D = E.day, L = D.d, ui = E.storyUI, pp = E.pressPanel, hq = MX.fork || {};
   let dlg = E.dialogue.active;
   return [g.drunk, g.energy, E.time.min, g.time.day, E.controller.speedMul || 1, pp.open ? 1 : 0, m.pedal ? 1 : 0, m.piece ? (m.piece.phase === "pressing" ? 2 : 1) : 0, d.active ? 1 : 0, d.look || 0, f.v, f.lift, f.engine ? 1 : 0, hq.rpm || 0, f.lights ? 1 : 0, f.driver ? 1 : 0, f.steer,
-    k.pos.x, k.pos.y, k.pos.z, k.root.rotation.y, k.pose, k.path ? 1 : 0, k.fast ? 1 : 0, E.panels.isOpen() ? 1 : 0, dlg ? dlg.npcId : "", E.props.held ? E.props.held.obj._id : -1, MX.hover, (E.settings.data.marker !== false && ui.order) || null, (E.settings.data.marker !== false && ui.quest) || null, MX.jolt || 0, g.order ? g.order.stage : "none", D.lightLevel, D.weather, E.inventory.has("vodka_matte") ? (E.inventory.get("vodka_matte").fill ?? 1) : -1, E.voice.current ? E.voice.current.speaker : "", E.radio.on ? 1 : 0, E.durak.el ? 1 : 0, E.decor ? g.scrapDays || 0 : 0, E.yard.truck.visible ? 1 : 0, g.flags.vitalyaAtPress ? 1 : 0, E.settings.data.preset, E.radio.on ? E.radio.label()[0] + "\n" + E.radio.label()[1] : "", E.settings.data.mouseSensitivity || 1, E.settings.data.fov || 70, m.ramOffset || 0];
+    k.pos.x, k.pos.y, k.pos.z, k.root.rotation.y, k.pose, k.path ? 1 : 0, k.fast ? 1 : 0, E.panels.isOpen() ? 1 : 0, dlg ? dlg.npcId : "", E.props.held ? E.props.held.obj._id : -1, MX.hover, (E.settings.data.marker !== false && ui.order) || null, (E.settings.data.marker !== false && ui.quest) || null, MX.jolt || 0, g.order ? g.order.stage : "none", D.lightLevel, D.weather, E.inventory.has("vodka_matte") ? (E.inventory.get("vodka_matte").fill ?? 1) : -1, E.voice.current ? E.voice.current.speaker : "", E.radio.on ? 1 : 0, E.durak.el ? 1 : 0, E.decor ? g.scrapDays || 0 : 0, E.yard.truck.visible ? 1 : 0, g.flags.vitalyaAtPress ? 1 : 0, E.settings.data.preset, E.radio.on ? E.radio.label()[0] + "\n" + E.radio.label()[1] : "", E.settings.data.mouseSensitivity || 1, E.settings.data.fov || 70, m.ramOffset || 0, [E.settings.data.vrTurn, E.settings.data.vrMove, E.settings.data.vrHeight].join("|")];
 };
 MX.light = () => { let L = MX.app.day.d, s = L.sun, R = L.skyMat.uniforms, h = (c) => [c.r, c.g, c.b]; return [s.position.x - 18, s.position.y, s.position.z - 6, s.intensity, h(s.color), h(R.uTop.value), h(R.uHor.value), R.uCloud.value, MX.app.day.lightLevel, L.lamp ? L.lamp.intensity : 0, h(L.sky[0].color), MX.app.day.drops.visible ? (MX.app.day.dropMat.uniforms.uSnow.value ? 2 : 1) : 0, MX.engine.scene.fog.density, h(MX.engine.scene.fog.color)]; };
 MX.doors = () => MX.app.press && MX.colliders.boxes.map((b) => [b.minX, b.maxX, b.minZ, b.maxZ, b.level === null ? -1 : b.level, b.enabled ? 1 : 0]);

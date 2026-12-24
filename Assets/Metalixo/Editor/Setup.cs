@@ -196,6 +196,10 @@ namespace Metalixo.EditorTools
             if (r.summary.result == UnityEditor.Build.Reporting.BuildResult.Succeeded) EditorUtility.RevealInFinder("Build/MetalixoSimulator/MetalixoSimulator.exe"); else EditorUtility.DisplayDialog("Metalixo", "EXE не собрался. Красный текст из окна Console пришли мне.", "Ок");
         }
 
+        const string DeskItem = "Metalixo/Проверка без шлема (мышь и клавиатура)";
+        [MenuItem(DeskItem, priority = 41)] static void DeskMode() => EditorPrefs.SetBool("mx.desktop", !EditorPrefs.GetBool("mx.desktop", false));
+        [MenuItem(DeskItem, true)] static bool DeskCheck() { Menu.SetChecked(DeskItem, EditorPrefs.GetBool("mx.desktop", false)); return true; }
+
         [MenuItem("Metalixo/Стереть сохранение", priority = 40)]
         static void Wipe() { var p = Path.Combine(Application.persistentDataPath, "save.json"); if (File.Exists(p) && EditorUtility.DisplayDialog("Metalixo", "Стереть сохранённую игру?", "Стереть", "Нет")) File.Delete(p); }
     }

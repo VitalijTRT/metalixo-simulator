@@ -70,12 +70,31 @@ init('UM','(() => ({ touch: !1 }))');
 init('rM','(() => 0)');
 body('YQ','spawnBundle',src.slice(meth('YQ','spawnBundle').value.body.start+1,meth('YQ','spawnBundle').value.body.end-1));
 // third person body
-init('qe','class { constructor() { this.third = !1; this.root = new Sq(); } toggle() { return (this.third = !this.third), MXemit("third", this.third ? 1 : 0), this.third; } update() {} chase() {} }');
+init('qe','class { constructor() { this.third = !1; this.root = new Sq(); } toggle() { return !0; } update() {} chase() {} }');
 // the async boot runs in one go
 { const f=decl.get('up').d; put(f.start,f.start+5,''); }
 rep('await Ro()','0',99);
 { const last=ast.body[ast.body.length-1]; put(last.start,last.end,'/*BOOT*/'); }
 rep('function QE(X) {','E.keepSave = () => kq(!0); E.dayEnd = hq; function QE(X) {');
+// ---- everything the player reads names Touch controller buttons, not keys ----
+const vr=[['>Закрыть (Esc)</button></div><div class="svg">','>Закрыть (B)</button></div><div class="svg">'],['Закрыть (Tab)','Закрыть (B)'],['Журнал заданий (J)','Журнал заданий (X)'],['title="Журнал (J)"','title="Журнал (X)"'],
+ ['"E — пульт: станции, громкость"','"пульт: станции, громкость"'],['на месте. F — глоток, Tab — инвентарь.','на месте. Держи B, и бутылка в руке. A — карманы.'],['Подойди к ванне у пресса (E) — переложите','Подойди к ванне у пресса и нажми курок — переложите'],['на погрузчике (сядь — E) или','на погрузчике (сесть — курок) или'],
+ ['Ванна у пресса. Подойди к ней (E) — переложите','Ванна у пресса. Подойди к ней и нажми курок — переложите'],['Иди к прессу (E у пульта)','Иди к прессу (курок у пульта)'],['ПЕДАЛЬ — держать (Пробел)','ПЕДАЛЬ — держать левый курок'],['title="R">↻ Развернуть (R)','title="X">↻ Развернуть (X)'],['title="T">⇅ Перевернуть (T)','title="Y">⇅ Перевернуть (Y)'],
+ ['>Взять заготовку</button>\n  <button class="pedal"','>Взять заготовку (A)</button>\n  <button class="pedal"'],['>Измерить и снять</button>','>Измерить и снять (A)</button>'],['Чертёж (Q)','Чертёж (нажать левый стик)'],['Отойти от пресса (Esc)','Отойти от пресса (B)'],['сколько нужно (R / T)','сколько нужно (X / Y)'],
+ ['Ещё раз — R.','Ещё раз — A.'],['Лёня за рулём. R — стартер (держать).','Лёня за рулём. A — стартер.'],['"стартер — R"','"стартер — A"'],['data-a="close" style="margin-left:auto">Закрыть (Esc)','data-a="close" style="margin-left:auto">Закрыть (B)'],['(Tab → \\xABПосмотреть\\xBB)','(Y)']];
+for(const [a,b] of vr) rep(a,b,99);
+rep('"E — положить \\xB7 F — бросить"','"отпусти боковую кнопку — бросишь"',99);
+rep('name: "Взгляд со стороны"','name: "Производственная гимнастика"'); rep('desc: "Посмотреть на Лёню со стороны (C). Зрелище."','desc: "Подпрыгнуть и присесть. Спина сказала спасибо."');
+rep('"Камера от третьего лица. Вот он, Лёня. Красавец."','"Хрустнуло в трёх местах. Зато размялся."');
+const cut=(a,b,s)=>{const i=src.indexOf(a); if(i<0) throw Error('no '+a); const j=src.indexOf(b,i); put(i,j,s);};
+cut('<div class="keys">R — стартер','</div>','<div class="keys">Левый стик — газ и руль \\xB7 Левая боковая — тормоз \\xB7 Правый стик ↑↓ — вилы \\xB7 A — стартер \\xB7 X — фары \\xB7 B — бибикнуть \\xB7 Y — выйти');
+cut('<div class="keys">← → станция','</div>','<div class="keys">');
+cut('<div class="keys">WASD','</div>','<div class="keys">Левый стик — ходьба, нажать — бегом \\xB7 Правый стик ←→ — поворот, ↑ — прыжок, ↓ — пригнуться<br>Курок — действие \\xB7 Боковая — взять, отпустить — бросить<br>A — карманы \\xB7 B — \\xABМатовая\\xBB в руке, у рта наклони \\xB7 X — журнал \\xB7 Y — чертёж<br>У пресса: левый курок — педаль \\xB7 X и Y — развернуть и перевернуть \\xB7 A — взять или снять деталь \\xB7 B — отойти');
+rep('<label>Чувствительность мыши','<label>Поворот правым стиком<select data-set="vrTurn"><option value="30">Рывком на 30°</option><option value="45">Рывком на 45°</option><option value="smooth">Плавно</option></select></label><label>Идти<select data-set="vrMove"><option value="head">Куда смотрю</option><option value="hand">Куда показывает левая рука</option></select></label><label>Рост<select data-set="vrHeight"><option value="auto">Подстроить (можно играть сидя)</option><option value="raw">Мой настоящий</option></select></label><button class="pm-btn" data-act="vrcenter">Выровнять вид и рост</button><label style="display:none">Чувствительность мыши');
+rep('<label style="display:flex;align-items:center;gap:8px;min-height:40px"><input type="checkbox" data-set="autoRes"','<label style="display:none"><input type="checkbox" data-set="autoRes"'); rep('<label style="display:flex;align-items:center;gap:8px;min-height:40px">Размер интерфейса','<label style="display:none">Размер интерфейса'); rep('<label>Ограничение FPS','<label style="display:none">Ограничение FPS');
+rep('let i = this.menu.querySelector("[data-set=mouseSensitivity]");','for (let z of ["vrTurn", "vrMove", "vrHeight"]) { let w = this.menu.querySelector("[data-set=" + z + "]"); w.value = q.data[z]; w.addEventListener("change", (h) => q.set(z, h.target.value)); } let i = this.menu.querySelector("[data-set=mouseSensitivity]");');
+rep('mouseSensitivity: 1, autoRes','vrTurn: "30", vrMove: "head", vrHeight: "auto", mouseSensitivity: 1, autoRes');
+rep('V.onclick = () => q[V.dataset.act]?.();','V.onclick = () => (V.dataset.act === "vrcenter" ? MXemit("vr", "center") : q[V.dataset.act]?.());');
 ed.sort((a,b)=>b[0]-a[0]||b[1]-a[1]); let prev=1e12; for(const [a,b,s] of ed){ if(b>prev){ console.log('overlap',src.slice(a,a+80),'|',s.slice(0,60)); process.exit(1);} src=src.slice(0,a)+s+src.slice(b); prev=a; }
 const wraps=GEO.map(g=>`var ${g} = wrapGeo(${g}$r, "${g}");`).join('\n');
 const shim=fs.readFileSync('shim.js','utf8').replace('/*TX*/null',()=>TX);

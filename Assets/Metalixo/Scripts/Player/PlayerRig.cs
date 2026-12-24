@@ -1,18 +1,17 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.XR;
-#if ENABLE_INPUT_SYSTEM
-using UnityEngine.InputSystem;
-#endif
 
 namespace Metalixo
 {
-    /// <summary>Лёня himself: headset or mouse and keyboard, walking, hands, laser and the panel in front of him.</summary>
+    /// <summary>Лёня himself: head, walking, crouching, jumping, hands, laser and the panel in front of him.</summary>
     public class PlayerRig : MonoBehaviour
     {
         public Camera cam; public Transform space;     // space = tracking origin
         [System.NonSerialized] public bool vr, modal, press, driving, title = true; [System.NonSerialized] public WorldRoot world; [System.NonSerialized] public WalkMap map; [System.NonSerialized] public UiView ui; [System.NonSerialized] public GameCore core; [System.NonSerialized] public SoundView sound;
         [System.NonSerialized] public float speedMul = 1, drunk, sensitivity = 1, fov = 70; [System.NonSerialized] public Transform forklift, bottleModel; [System.NonSerialized] public bool hasBottle; [System.NonSerialized] public Person talkTo; [System.NonSerialized] public Transform held;
+        /// <summary>Set from the game's own pause menu.</summary>
+        [System.NonSerialized] public string turnMode = "30"; [System.NonSerialized] public bool byHand, autoHeight = true; float lift, low, hop, hopV; bool crouch, flick, hopped, crouched, centred; Pad holder; public bool Crouched => crouch;
         public readonly Pad left = new Pad(XRNode.LeftHand), right = new Pad(XRNode.RightHand); HandView hl, hr;
         Vector3 feet = new Vector3(3.75f, 0, -9.2f), home = new Vector3(3.75f, 0, -9.2f); float homeYaw = 100; float yaw, pitch, eye = 1.66f, eyeWant = 1.66f, bob, snapWait; Vector2 vel; bool run, wasDriving, pedal, horn; float driveLook, t; Vector3 lastFork; float lastForkYaw;
         Transform panel; MeshRenderer panelR; Vector3 panelPos; Quaternion panelRot = Quaternion.identity; float panelW = 2; bool panelFixed; LineRenderer laser; Transform dot; Pad pointer; bool onUi; int uiHand = 1; float drinkT; Quaternion grab0; bool grabbing; Pad grabPad; float turned;
@@ -21,13 +20,10 @@ namespace Metalixo
         public void Init(RenderTexture rt)
         {
             hl = new HandView(world.handLeft, world.handBonesLeft); hr = new HandView(world.handRight, world.handBonesRight); hl.Show(false); hr.Show(false);
-            vr = Headset.On;
+            vr = Headset.On; holder = right;
             if (vr)
             {
-                var l = new List<XRInputSubsystem>(); SubsystemManager.GetSubsystems(l); foreach (var s in l) s.TrySetTrackingOriginMode(TrackingOriginModeFlags.Floor);
-#if ENABLE_INPUT_SYSTEM
-                var d = cam.gameObject.AddComponent<UnityEngine.InputSystem.XR.TrackedPoseDriver>(); var ap = new InputAction("pos", InputActionType.Value, "<XRHMD>/centerEyePosition"); var ar = new InputAction("rot", InputActionType.Value, "<XRHMD>/centerEyeRotation"); ap.Enable(); ar.Enable(); d.positionInput = new InputActionProperty(ap); d.rotationInput = new InputActionProperty(ar);
-#endif
+                Headset.Floor(); cam.transform.localPosition = new Vector3(0, 1.62f, 0); cam.transform.localRotation = Quaternion.identity; HeadPose();
                 var q = GameObject.CreatePrimitive(PrimitiveType.Quad); Destroy(q.GetComponent<Collider>()); q.name = "Panel"; panel = q.transform; panelR = q.GetComponent<MeshRenderer>(); panelR.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off; panelR.sharedMaterial = new Material(world.panel) { mainTexture = rt };
                 var g = new GameObject("laser"); laser = g.AddComponent<LineRenderer>(); laser.positionCount = 2; laser.startWidth = .004f; laser.endWidth = .0015f; laser.sharedMaterial = world.fadeMaterial; laser.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off; laser.useWorldSpace = true;
                 dot = GameObject.CreatePrimitive(PrimitiveType.Sphere).transform; Destroy(dot.GetComponent<Collider>()); dot.localScale = Vector3.one * .012f; dot.GetComponent<MeshRenderer>().sharedMaterial = world.fadeMaterial; pointer = right; hl.Show(true); hr.Show(true);
@@ -36,7 +32,13 @@ namespace Metalixo
         }
 
         void OnEnable() => Application.onBeforeRender += Late; void OnDisable() => Application.onBeforeRender -= Late;
-        void Late() { if (vr && hl != null) { left.Pose(); right.Pose(); Hands(0); } }
+        void Late() { if (vr && hl != null) { HeadPose(); left.Pose(); right.Pose(); Hands(0); } }
+
+        void HeadPose() { if (Headset.Head(out var p, out var q)) { cam.transform.localPosition = p; cam.transform.localRotation = q; } }
+
+        /// <summary>Stand Лёня at the player's real eye level; someone sitting on a chair is raised to standing height.</summary>
+        void Height() { float h = cam.transform.localPosition.y; lift = autoHeight && h < 1.38f ? 1.62f - h : h < .4f ? 1.62f : 0; }
+        public void Recentre() { if (!vr) return; Headset.Floor(); crouch = false; low = 0; Height(); panelFixed = false; panelPos = Vector3.zero; if (!driving) PutHead(feet); else wasDriving = false; }
 
         public void Teleport(Vector3 eyePos, Vector3 look)
         {
@@ -47,7 +49,7 @@ namespace Metalixo
             panelFixed = false; panelPos = Vector3.zero;
         }
 
-        void PutHead(Vector3 f) { var h = space.rotation * cam.transform.localPosition; space.position = new Vector3(f.x - h.x, f.y, f.z - h.z); }
+        void PutHead(Vector3 f) { var h = space.rotation * cam.transform.localPosition; space.position = new Vector3(f.x - h.x, f.y + lift + low + hop, f.z - h.z); }
 
         public void Kick(float p) { if (!vr) pitch -= p * Mathf.Rad2Deg; }
 
@@ -55,34 +57,39 @@ namespace Metalixo
         public void Tick(float dt)
         {
             t += dt; bool can = !modal && !title;
-            if (vr) { left.Poll(); right.Poll(); if (title) { feet = home; if (t < 2) { space.rotation = Quaternion.Euler(0, homeYaw - cam.transform.localEulerAngles.y, 0); panelFixed = false; } PutHead(home); } }
+            if (vr) { HeadPose(); left.Poll(); right.Poll(); if (title) { feet = home; if (t < 4) Height(); if (t < 2.5f) { space.rotation = Quaternion.Euler(0, homeYaw - cam.transform.localEulerAngles.y, 0); panelFixed = false; } PutHead(home); } }
             if (driving) Drive(dt); else { if (wasDriving) { wasDriving = false; core.Command("key", "KeyW", false); } Walk(dt, can && !press); }
             if (vr) VrButtons(dt); else DeskButtons();
-            if (vr) { Hands(dt); Panel(dt); Laser(); Drink(dt); if (press) Sheet(); } else DeskPointer();
-            if (held && vr) { held.position = space.TransformPoint(right.pos) + space.rotation * right.rot * new Vector3(0, -.06f, .05f); held.rotation = Quaternion.Euler(0, (space.rotation * right.rot).eulerAngles.y, 0); }
+            if (vr) { Hands(dt); Panel(dt); Laser(); Drink(dt); if (press) Sheet(); else grabbing = false; } else DeskPointer();
+            if (held && vr) { held.position = space.TransformPoint(holder.pos) + space.rotation * holder.rot * new Vector3(0, -.06f, .05f); held.rotation = Quaternion.Euler(0, (space.rotation * holder.rot).eulerAngles.y, 0); }
         }
 
         void Walk(float dt, bool can)
         {
-            Vector2 m = Vector2.zero; float speed = (run ? 2.6f : 1.45f) * speedMul;
+            Vector2 m = Vector2.zero; float speed = (crouch && vr ? .75f : run ? 2.6f : 1.45f) * speedMul;
             if (can)
             {
-                if (vr) { m = left.stick.magnitude > .18f ? left.stick : Vector2.zero; if (left.ClickDown) run = !run; }
+                if (vr) { m = left.stick.magnitude > .18f ? left.stick : Vector2.zero; if (left.ClickDown) { run = !run; crouch = false; } Body(); }
                 else { m = new Vector2((Desk.Held("KeyD") || Desk.Held("ArrowRight") ? 1 : 0) - (Desk.Held("KeyA") || Desk.Held("ArrowLeft") ? 1 : 0), (Desk.Held("KeyW") || Desk.Held("ArrowUp") ? 1 : 0) - (Desk.Held("KeyS") || Desk.Held("ArrowDown") ? 1 : 0)); speed = (Desk.Run ? 3 : 1.35f) * speedMul; if (m.sqrMagnitude > 0) eyeWant = 1.66f; }
             }
             if (m.magnitude > 1) m.Normalize(); if (m == Vector2.zero && vr && run && left.stick.magnitude < .1f && vel.magnitude < .05f) run = false;
             if (!vr && can) { var l = Desk.Look * (.11f * sensitivity); yaw += l.x; pitch = Mathf.Clamp(pitch - l.y, -83, 83); if (drunk > .05f) yaw += Mathf.Sin(t * .37f) * .05f * drunk * (60 * dt); }
             if (!vr && talkTo && modal) { var d = talkTo.HeadPos - cam.transform.position; yaw = Mathf.LerpAngle(yaw, Mathf.Atan2(d.x, d.z) * Mathf.Rad2Deg, 1 - Mathf.Exp(-5 * dt)); pitch = Mathf.Lerp(pitch, -Mathf.Atan2(d.y, new Vector2(d.x, d.z).magnitude) * Mathf.Rad2Deg + 5, 1 - Mathf.Exp(-5 * dt)); }
             if (drunk > .05f && m.sqrMagnitude > 0) m.x += Mathf.Sin(t * .9f) * .45f * drunk * drunk;
-            float h = (vr ? cam.transform.eulerAngles.y : yaw) * Mathf.Deg2Rad; var w = new Vector2(m.x * Mathf.Cos(h) + m.y * Mathf.Sin(h), -m.x * Mathf.Sin(h) + m.y * Mathf.Cos(h)) * speed;
+            float h = (vr ? byHand && left.valid ? Flat(space.rotation * left.aim) : Flat(cam.transform.rotation) : yaw) * Mathf.Deg2Rad; var w = new Vector2(m.x * Mathf.Cos(h) + m.y * Mathf.Sin(h), -m.x * Mathf.Sin(h) + m.y * Mathf.Cos(h)) * speed;
             vel = Vector2.Lerp(vel, w, 1 - Mathf.Exp(-(m.sqrMagnitude > 0 ? 9 : 12) * dt));
             if (vr && !title) { var hp = cam.transform.position; feet.x = hp.x; feet.z = hp.z; }
             var before = new Vector2(feet.x, feet.z); var r = map.Resolve(feet.x + vel.x * dt, feet.z + vel.y * dt, .24f, feet.y, world.people); feet.x = r.x; feet.z = r.y; float y = map.Height(feet.x, feet.z, feet.y); feet.y = Mathf.Lerp(feet.y, y, 1 - Mathf.Exp(-14 * dt));
             float moved = (r - before).magnitude; if (vel.magnitude > .3f) sound.Steps(Mathf.Min(moved, .2f), feet.z > .4f);
             if (vr)
             {
-                PutHead(feet); snapWait -= dt;
-                if (can || press) { if (Mathf.Abs(right.stick.x) < .4f) snapWait = 0; else if (snapWait <= 0) { snapWait = 99; space.rotation = Quaternion.Euler(0, space.eulerAngles.y + Mathf.Sign(right.stick.x) * 30, 0); PutHead(feet); } }
+                float tall = cam.transform.localPosition.y + lift; low = Mathf.Lerp(low, crouch ? Mathf.Min(0, .95f - tall) : 0, 1 - Mathf.Exp(-10 * dt)); if (hopV != 0 || hop > 0) { hop += hopV * dt; hopV -= 9.8f * dt; if (hop <= 0) { hop = 0; hopV = 0; sound.Steps(.8f, feet.z > .4f); left.Buzz(.3f, .05f); right.Buzz(.3f, .05f); } }
+                PutHead(feet); snapWait -= dt; float sx = Mathf.Abs(right.stick.x) > Mathf.Abs(right.stick.y) ? right.stick.x : 0;
+                if (can || press)
+                {
+                    if (turnMode == "smooth") { if (Mathf.Abs(sx) > .2f) Turn(sx * 110 * dt); }
+                    else if (Mathf.Abs(sx) < .4f) snapWait = 0; else if (snapWait <= 0) { snapWait = 99; Turn(Mathf.Sign(sx) * (turnMode == "45" ? 45 : 30)); }
+                }
             }
             else
             {
@@ -91,10 +98,22 @@ namespace Metalixo
             }
         }
 
+        void Turn(float a) { space.rotation = Quaternion.Euler(0, space.eulerAngles.y + a, 0); PutHead(feet); }
+        static float Flat(Quaternion q) { var f = q * Vector3.forward; if (Mathf.Abs(f.y) > .92f) f = q * (f.y > 0 ? Vector3.down : Vector3.up); return Mathf.Atan2(f.x, f.z) * Mathf.Rad2Deg; }
+
+        /// <summary>Right stick up = jump, down (or pressed) = crouch and back.</summary>
+        void Body()
+        {
+            float y = right.stick.y; bool steep = Mathf.Abs(y) > .8f && Mathf.Abs(right.stick.x) < .5f; bool up = steep && y > 0 && !flick, down = steep && y < 0 && !flick || right.ClickDown; if (steep) flick = true; else if (Mathf.Abs(y) < .4f) flick = false;
+            if (down) { crouch = !crouch; run = false; crouched = true; right.Buzz(.2f, .03f); }
+            else if (up) { if (crouch) crouch = false; else if (hop <= 0 && hopV == 0) { hopV = 2.7f; hopped = true; } }
+            if (hopped && crouched) { hopped = crouched = false; if (!centred) { centred = true; core.Command("gym"); } }
+        }
+
         void Drive(float dt)
         {
             if (!forklift) return; float fy = Quaternion.LookRotation(Vector3.ProjectOnPlane(forklift.rotation * Vector3.back, Vector3.up)).eulerAngles.y; var seat = forklift.TransformPoint(new Vector3(0, 1.95f, .32f));
-            if (!wasDriving) { wasDriving = true; driveLook = 0; pitch = 7; if (vr) { space.rotation = Quaternion.Euler(0, fy - cam.transform.localEulerAngles.y, 0); space.position += seat - cam.transform.position; } }
+            if (!wasDriving) { wasDriving = true; crouch = false; low = hop = hopV = 0; driveLook = 0; pitch = 7; if (vr) { space.rotation = Quaternion.Euler(0, fy - cam.transform.localEulerAngles.y, 0); space.position += seat - cam.transform.position; } }
             else if (vr) { float dy = Mathf.DeltaAngle(lastForkYaw, fy); space.RotateAround(lastFork, Vector3.up, dy); space.position += forklift.position - lastFork; }
             lastFork = forklift.position; lastForkYaw = fy; feet = forklift.position;
             if (!vr) { if (!modal) { var l = Desk.Look * (.11f * sensitivity); driveLook = Mathf.Clamp(driveLook + l.x, -140, 140); pitch = Mathf.Clamp(pitch - l.y, -45, 68); } yaw = fy + driveLook; cam.transform.SetPositionAndRotation(seat, Quaternion.Euler(pitch, yaw, 0)); }
@@ -115,18 +134,24 @@ namespace Metalixo
             var c = Desk.Cursor; var p = UnityEngine.UIElements.RuntimePanelUtils.ScreenToPanel(ui.root.panel, new Vector2(c.x, Screen.height - c.y)); ui.Hover(p, out _); if (Desk.Click) ui.Press(); if (Desk.ClickUp) ui.Release(); ui.Scroll(-Desk.Wheel * 60);
         }
 
+        /// <summary>Every button of both controllers. What a button does depends on where Лёня is.</summary>
         void VrButtons(float dt)
         {
-            if (title) return;
-            if (left.MenuDown) Key("Escape");
+            if (title) return; if (left.MenuDown) { Key("Escape"); return; }
             if (driving)
             {
+                if (modal) { if (right.BDown) Key("Escape"); return; }
                 if (right.ADown) Key("KeyR"); if (left.ADown) Key("KeyL"); if (left.BDown) Key("KeyE"); if (right.b != horn) { horn = right.b; core.Command("key", "KeyH", horn); }
                 return;
             }
-            if (press) { if (left.ADown) Key("KeyR"); if (left.BDown) Key("KeyT"); bool p = left.TriggerHeld && !(onUi && uiHand == 0); if (p != pedal) { pedal = p; core.Command("key", "Space", p); left.Buzz(.3f, .04f); } if (right.ADown) Key("KeyQ"); return; }
+            if (press)
+            {
+                if (left.ADown) Key("KeyR"); if (left.BDown) Key("KeyT"); if (right.ADown) core.Command("piece"); if (right.BDown) Key("Escape"); if (left.ClickDown) Key("KeyQ");
+                bool p = left.TriggerHeld; if (p != pedal) { pedal = p; core.Command("key", "Space", p); left.Buzz(.3f, .04f); } return;
+            }
             if (pedal) { pedal = false; core.Command("key", "Space", false); }
-            if (right.ADown) Key("Tab"); if (left.ADown) Key("KeyJ"); if (left.BDown) Key("KeyQ");
+            if (modal) { if (right.BDown || left.BDown) Key("Escape"); return; }
+            if (right.ADown) Key("Tab"); if (left.ADown) Key("KeyJ"); if (left.BDown) Key("KeyQ"); if (right.BDown && !hasBottle && !held) core.Command("sip");
         }
 
         void Hands(float dt)
@@ -161,12 +186,15 @@ namespace Metalixo
             {
                 var l = panel.InverseTransformPoint(r.GetPoint(d)); if (Mathf.Abs(l.x) < .5f && Mathf.Abs(l.y) < .5f) { hot = ui.Hover(new Vector2((l.x + .5f) * 1600, (.5f - l.y) * 900), out var on); onUi = on || modal || title; if (onUi) { len = d; dot.position = r.GetPoint(d - .004f); } }
             }
-            if (!onUi) ui.Leave(); bool show = onUi; laser.enabled = show; dot.gameObject.SetActive(show); if (show) { laser.SetPosition(0, r.origin); laser.SetPosition(1, r.GetPoint(len)); }
-            if (pointer.TriggerDown) { if (hot && ui.Press()) pointer.Buzz(.35f, .03f); else if (!onUi && !modal && !title && hoverHand >= 0) { core.Command("use"); (hoverHand == 0 ? left : right).Buzz(.5f, .05f); } }
-            if (pointer.TriggerUp) ui.Release(); if (ask) ui.Scroll(-right.stick.y * 9);
-            if (!modal && !title && !press) { if (right.GripDown && !held && hoverHand >= 0 && hoverTake) { core.Command("use"); right.Buzz(.6f, .06f); } if (right.GripUp && held) { var v = space.rotation * right.vel * 1.25f; core.Command("drop", v.x, v.y, -v.z); held = null; } }
+            var hand = hoverHand == 0 ? left : right; bool aimAt = !ask && !driving && !held && hoverHand >= 0; if (aimAt) { r = Aim(hand); len = Mathf.Max(.05f, Vector3.Dot(hoverPoint - r.origin, r.direction)); }
+            if (!onUi) ui.Leave(); bool show = onUi || aimAt && len > .12f; laser.enabled = show; dot.gameObject.SetActive(onUi); if (show) { laser.SetPosition(0, r.origin); laser.SetPosition(1, r.GetPoint(len)); }
+            if (pointer.TriggerDown || ask && !press && pointer == right && right.ADown) { if (hot && ui.Press()) pointer.Buzz(.35f, .03f); else if (!onUi && !modal && !title && hoverHand >= 0) { holder = hand; core.Command("use"); hand.Buzz(.5f, .05f); } }
+            if (pointer.TriggerUp || ask && !pointer.TriggerHeld && !right.a) ui.Release(); if (ask) ui.Scroll(-right.stick.y * 9);
+            if (modal || title || press || driving) return;
+            if (!held && hoverHand >= 0 && hoverTake && hand.GripDown) { holder = hand; core.Command("use"); hand.Buzz(.6f, .06f); }
+            else if (held && (holder.GripUp || holder.TriggerDown && !holder.GripHeld)) { var v = space.rotation * holder.vel * 1.25f; core.Command("drop", v.x, v.y, -v.z); held = null; }
         }
-        [System.NonSerialized] public int hoverHand = -1; [System.NonSerialized] public bool hoverTake;
+        [System.NonSerialized] public int hoverHand = -1; [System.NonSerialized] public Vector3 hoverPoint; [System.NonSerialized] public bool hoverTake;
 
         void Drink(float dt)
         {
@@ -196,7 +224,7 @@ namespace Metalixo
             if (press) return 0; Put(Aim(left), .06f, .07f); Put(Aim(right), .06f, .07f); return 2;
         }
 
-        public Vector3 HoldPoint => vr ? space.TransformPoint(right.pos) + Vector3.down * .12f : cam.transform.position + cam.transform.forward * .75f + Vector3.down * .35f;
+        public Vector3 HoldPoint => vr ? space.TransformPoint(holder.pos) + Vector3.down * .12f : cam.transform.position + cam.transform.forward * .75f + Vector3.down * .35f;
         public float[] DriveAxes() => new[] { Mathf.Abs(left.stick.y) > .15f ? left.stick.y : 0, Mathf.Abs(left.stick.x) > .12f ? -left.stick.x : 0, left.GripHeld ? 1 : 0, right.stick.y > .5f ? 1 : 0, right.stick.y < -.5f ? 1 : 0 };
     }
 

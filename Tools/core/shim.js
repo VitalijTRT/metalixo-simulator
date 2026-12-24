@@ -45,7 +45,7 @@ var sel1 = (el, s) => {
   return m;
 };
 var SEL = {};
-var parseSel = (s) => SEL[s] || (SEL[s] = s.split(",").map((g) => g.trim().split(/\s+/).map((p) => { let r = { tag: null, cls: [], at: [] }; p.replace(/\[([\w-]+)(?:=["']?([^\]"']*)["']?)?\]/g, (m, k, v) => { r.at.push([k, v]); return ""; }).replace(/\.([\w-]+)/g, (m, c) => { r.cls.push(c); return ""; }).replace(/^[\w-]+/, (t) => { r.tag = t; return ""; }); return r; })));
+var parseSel = (s) => SEL[s] || (SEL[s] = s.split(",").map((g) => g.trim().split(/\s+/).map((p) => { let r = { tag: null, cls: [], at: [] }; p.replace(/\[([\w-]+)(?:=["']?([^\]"']*)["']?)?\]/g, (m, k, v) => { r.at.push([k, m.includes("=") ? v ?? "" : undefined]); return ""; }).replace(/\.([\w-]+)/g, (m, c) => { r.cls.push(c); return ""; }).replace(/^[\w-]+/, (t) => { r.tag = t; return ""; }); return r; })));
 var match1 = (el, p) => { if (p.tag && el.tag !== p.tag) return false; for (let c of p.cls) if (!el._c.includes(c)) return false; for (let [k, v] of p.at) if (!(k in el._a) || (v !== undefined && el._a[k] !== v)) return false; return true; };
 var matchSel = (el, chain) => { let i = chain.length - 1; if (!match1(el, chain[i])) return false; i--; for (let p = el.parentNode; i >= 0 && p; p = p.parentNode) match1(p, chain[i]) && i--; return i < 0; };
 class MXEl {

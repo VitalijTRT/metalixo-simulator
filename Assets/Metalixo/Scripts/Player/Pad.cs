@@ -8,15 +8,6 @@ using UnityEngine.InputSystem.Controls;
 
 namespace Metalixo
 {
-    /// <summary>Is a headset really running?</summary>
-    public static class Headset
-    {
-        static readonly List<XRDisplaySubsystem> list = new List<XRDisplaySubsystem>();
-        static XRDisplaySubsystem Find() { SubsystemManager.GetSubsystems(list); foreach (var d in list) if (d.running) return d; return null; }
-        public static bool On => Find() != null;
-        public static void Resolution(float k) { var d = Find(); if (d != null) d.scaleOfAllRenderTargets = k; }
-    }
-
     /// <summary>One Touch controller.</summary>
     public class Pad
     {
@@ -24,26 +15,44 @@ namespace Metalixo
         bool a0, b0, m0, c0, t0, g0; public bool ADown, BDown, MenuDown, ClickDown, TriggerDown, TriggerUp, GripDown, GripUp; public bool TriggerHeld => t0; public bool GripHeld => g0;
         public Pad(XRNode n) { node = n; }
 
+#if ENABLE_INPUT_SYSTEM
+        UnityEngine.InputSystem.XR.XRController C => node == XRNode.LeftHand ? UnityEngine.InputSystem.XR.XRController.leftHand : UnityEngine.InputSystem.XR.XRController.rightHand;
+        static bool V3(UnityEngine.InputSystem.InputControl c, string n, out Vector3 v) { v = default; var q = c?.TryGetChildControl<Vector3Control>(n); if (q == null) return false; v = q.ReadValue(); return true; }
+        static bool Rot(UnityEngine.InputSystem.InputControl c, string n, out Quaternion v) { v = Quaternion.identity; var q = c?.TryGetChildControl<QuaternionControl>(n); if (q == null) return false; v = q.ReadValue(); return v.x != 0 || v.y != 0 || v.z != 0 || v.w != 0; }
+        static float Ax(UnityEngine.InputSystem.InputControl c, string n) => c?.TryGetChildControl<AxisControl>(n)?.ReadValue() ?? 0;
+#endif
+
+        /// <summary>Where the hand is. Both of Unity's ways to read a controller are tried: which one answers depends on the runtime.</summary>
         public void Pose()
         {
-            if (!d.isValid) d = InputDevices.GetDeviceAtXRNode(node); valid = d.isValid; if (!valid) return;
-            if (d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.devicePosition, out var p)) pos = p; if (d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.deviceRotation, out var r)) rot = r; if (d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.deviceVelocity, out var v)) vel = v;
-            aimPos = pos; aim = rot * Quaternion.Euler(45, 0, 0);
-            if (d.TryGetFeatureValue(new InputFeatureUsage<Quaternion>("PointerRotation"), out var ar)) { aim = ar; if (d.TryGetFeatureValue(new InputFeatureUsage<Vector3>("PointerPosition"), out var ap)) aimPos = ap; }
-#if ENABLE_INPUT_SYSTEM
-            else
+            if (!d.isValid) d = InputDevices.GetDeviceAtXRNode(node); valid = false;
+            if (d.isValid)
             {
-                var c = node == XRNode.LeftHand ? UnityEngine.InputSystem.XR.XRController.leftHand : UnityEngine.InputSystem.XR.XRController.rightHand;
-                if (c != null) { var qr = c.TryGetChildControl<QuaternionControl>("pointerRotation"); var qp = c.TryGetChildControl<Vector3Control>("pointerPosition"); if (qr != null && qr.ReadValue() != default) { aim = qr.ReadValue(); if (qp != null) aimPos = qp.ReadValue(); } }
+                if (d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.devicePosition, out var p)) { pos = p; valid = true; } if (d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.deviceRotation, out var r)) rot = r; if (d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.deviceVelocity, out var v)) vel = v;
+                if (valid) { aimPos = pos; aim = rot * Quaternion.Euler(45, 0, 0); if (d.TryGetFeatureValue(new InputFeatureUsage<Quaternion>("PointerRotation"), out var ar)) { aim = ar; if (d.TryGetFeatureValue(new InputFeatureUsage<Vector3>("PointerPosition"), out var ap)) aimPos = ap; return; } }
             }
+#if ENABLE_INPUT_SYSTEM
+            var c = C; if (c == null) return;
+            if (!valid) { if (!V3(c, "devicePosition", out var p) || !Rot(c, "deviceRotation", out var r)) return; pos = p; rot = r; if (V3(c, "deviceVelocity", out var v)) vel = v; valid = true; aimPos = pos; aim = rot * Quaternion.Euler(45, 0, 0); }
+            if (Rot(c, "pointerRotation", out var qr)) { aim = qr; if (V3(c, "pointerPosition", out var qp)) aimPos = qp; }
 #endif
         }
 
         public void Poll()
         {
-            Pose(); if (!valid) return;
-            d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.primary2DAxis, out stick); d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.trigger, out trigger); d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.grip, out grip);
-            d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.primaryButton, out a); d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.secondaryButton, out b); d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.menuButton, out menu); d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.primary2DAxisClick, out click);
+            Pose(); if (!valid) { stick = Vector2.zero; trigger = grip = 0; a = b = menu = click = false; }
+            else if (d.isValid && d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.trigger, out trigger))
+            {
+                d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.primary2DAxis, out stick); d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.grip, out grip);
+                d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.primaryButton, out a); d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.secondaryButton, out b); d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.menuButton, out menu); d.TryGetFeatureValue(UnityEngine.XR.CommonUsages.primary2DAxisClick, out click);
+            }
+#if ENABLE_INPUT_SYSTEM
+            else
+            {
+                var c = C; var st = c?.TryGetChildControl<Vector2Control>("thumbstick") ?? c?.TryGetChildControl<Vector2Control>("joystick"); stick = st != null ? st.ReadValue() : Vector2.zero; trigger = Ax(c, "trigger"); grip = Ax(c, "grip");
+                a = Ax(c, "primaryButton") > .5f; b = Ax(c, "secondaryButton") > .5f; menu = Ax(c, "menu") > .5f; click = Ax(c, "thumbstickClicked") > .5f;
+            }
+#endif
             bool t = trigger > (t0 ? .35f : .6f), g = grip > (g0 ? .35f : .6f);
             ADown = a && !a0; BDown = b && !b0; MenuDown = menu && !m0; ClickDown = click && !c0; TriggerDown = t && !t0; TriggerUp = !t && t0; GripDown = g && !g0; GripUp = !g && g0; a0 = a; b0 = b; m0 = menu; c0 = click; t0 = t; g0 = g;
         }
@@ -51,7 +60,7 @@ namespace Metalixo
         public void Buzz(float amp, float sec) { if (d.isValid) d.SendHapticImpulse(0, amp, sec); }
     }
 
-    /// <summary>Keyboard and mouse, for playing without the headset.</summary>
+    /// <summary>Keyboard and mouse: only for checking the game without a headset (Metalixo menu).</summary>
     public static class Desk
     {
 #if ENABLE_INPUT_SYSTEM
