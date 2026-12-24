@@ -1,0 +1,11450 @@
+[
+{
+"tint": [
+0.3658,
+0.3472,
+0.314
+],
+"metal": 0,
+"smooth": 0,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "subfloor"
+},
+{
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 1,
+"base": "hallFloor.jpg",
+"normal": "hallFloor_n.jpg",
+"mask": "hallFloor_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "concrete",
+"dtile": 60,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "hallFloor"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/hallFloorEnd_3.jpg",
+"normal": "game/hallFloorEnd_4_n.jpg",
+"mask": "game/hallFloorEnd_5_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.7,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "hallFloorEnd"
+},
+{
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 1,
+"base": "hallWall_311.jpg",
+"normal": "hallWall_311_n.jpg",
+"mask": "hallWall_311_m.png",
+"tile": [
+0.02857,
+0.16129
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "concrete",
+"dtile": 60,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "hallWall_311"
+},
+{
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 1,
+"base": "hallWall_312.jpg",
+"normal": "hallWall_312_n.jpg",
+"mask": "hallWall_312_m.png",
+"tile": [
+0.02857,
+0.16129
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "concrete",
+"dtile": 60,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "hallWall_312"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/hallWall_313_10.jpg",
+"normal": "game/hallWall_311_7_n.jpg",
+"mask": null,
+"tile": [
+0.08333,
+0.16129
+],
+"off": [
+0,
+0
+],
+"nscale": 0.35,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "hallWall_313"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/hallWall_315_12.jpg",
+"normal": "game/hallWall_311_7_n.jpg",
+"mask": null,
+"tile": [
+0.40323,
+0.16129
+],
+"off": [
+0,
+0
+],
+"nscale": 0.35,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "hallWall_315"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/hallWall_316_14.jpg",
+"normal": "game/hallWall_311_7_n.jpg",
+"mask": null,
+"tile": [
+0.40323,
+0.16129
+],
+"off": [
+0,
+0
+],
+"nscale": 0.35,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "hallWall_316"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/hallWall_314_16.jpg",
+"normal": "game/hallWall_311_7_n.jpg",
+"mask": null,
+"tile": [
+0.08333,
+0.16129
+],
+"off": [
+0,
+0
+],
+"nscale": 0.35,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "hallWall_314"
+},
+{
+"tint": [
+0.1457,
+0.1666,
+0.1806
+],
+"metal": 0,
+"smooth": 0.88,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": [
+0.9103,
+0.8443,
+0.8183,
+1.122
+],
+"emap": "game/windowGlass_e_18.jpg",
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"name": "windowGlass"
+},
+{
+"tint": [
+0.2956,
+0.2883,
+0.2592
+],
+"metal": 0,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": [
+0.9103,
+0.8443,
+0.8183,
+0.599
+],
+"emap": "game/windowGlass_e_18.jpg",
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"name": "windowGlassDirty"
+},
+{
+"tint": [
+0.62,
+0.61,
+0.59
+],
+"metal": 1,
+"smooth": 0.55,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "steel"
+},
+{
+"tint": [
+0.867,
+0.871,
+0.8469
+],
+"metal": 0,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "cornice"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/pilaster_19.jpg",
+"normal": "game/hallWall_311_7_n.jpg",
+"mask": null,
+"tile": [
+1,
+0.16129
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "pilaster"
+},
+{
+"tint": [
+0.4335,
+0.4146,
+0.3808
+],
+"metal": 0,
+"smooth": 0.05,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "roofConcreteDark"
+},
+{
+"tint": [
+0.52,
+0.5,
+0.47
+],
+"metal": 0,
+"smooth": 0.12,
+"base": "concrete_rough.jpg",
+"normal": "concrete_rough_n.jpg",
+"mask": null,
+"tile": [
+4,
+4
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "roofConcrete"
+},
+{
+"tint": [
+0.883,
+0.879,
+0.8509
+],
+"metal": 0.1,
+"smooth": 0.55,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "pipe"
+},
+{
+"tint": [
+0.0948,
+0.0948,
+0.0948
+],
+"metal": 0,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "blackCable"
+},
+{
+"tint": [
+0.2956,
+0.2993,
+0.2883
+],
+"metal": 0.5,
+"smooth": 0.35,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "runwaySteel"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/insulationBoard_21.jpg",
+"normal": "game/insulationBoard_22_n.jpg",
+"mask": "game/insulationBoard_23_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "insulationBoard"
+},
+{
+"tint": [
+0.9111,
+0.9111,
+0.891
+],
+"metal": 0.2,
+"smooth": 0.6,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "radiator"
+},
+{
+"tint": [
+0.9313,
+0.9313,
+0.9152
+],
+"metal": 0,
+"smooth": 0.65,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "whitePlastic"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.3,
+"smooth": 1,
+"base": "game/craneYellow_24.jpg",
+"normal": "game/craneYellow_25_n.jpg",
+"mask": "game/craneYellow_26_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "craneYellow"
+},
+{
+"tint": [
+0.3029,
+0.3547,
+0.3103
+],
+"metal": 0.4,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "hoistGreen"
+},
+{
+"tint": [
+0.2447,
+0.281,
+0.2555
+],
+"metal": 0.4,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "hoistDrum"
+},
+{
+"tint": [
+0.875,
+0.704,
+0.1806
+],
+"metal": 0,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "pendantYellow"
+},
+{
+"tint": [
+0.1115,
+0.1115,
+0.1149
+],
+"metal": 0,
+"smooth": 0.45,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "blackPlastic"
+},
+{
+"tint": [
+0.811,
+0.819,
+0.7951
+],
+"metal": 0,
+"smooth": 0.6,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "gateBox"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.5,
+"smooth": 1,
+"base": "game/gatePanels_27.jpg",
+"normal": "game/gatePanels_28_n.jpg",
+"mask": "game/gatePanels_29_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "gatePanels"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": [
+1,
+0.9216,
+0.807,
+3
+],
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "gateGap"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/soffit_30.jpg",
+"normal": "game/soffit_31_n.jpg",
+"mask": "game/soffit_32_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "soffit"
+},
+{
+"tint": [
+0.3658,
+0.3845,
+0.3733
+],
+"metal": 0.55,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mezzSteel"
+},
+{
+"tint": [
+0.55,
+0.55,
+0.55
+],
+"metal": 0,
+"smooth": 0.2,
+"base": "rubber.jpg",
+"normal": "rubber_n.jpg",
+"mask": null,
+"tile": [
+2,
+2
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "tyre"
+},
+{
+"tint": [
+0.9434,
+0.9393,
+0.9152
+],
+"metal": 0,
+"smooth": 0.05,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "eps"
+},
+{
+"tint": [
+0.92,
+0.88,
+0.8
+],
+"metal": 0,
+"smooth": 0.25,
+"base": "plywood.jpg",
+"normal": "plywood_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "plywood"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/officePanel_36.jpg",
+"normal": "game/officePanel_37_n.jpg",
+"mask": "game/officePanel_38_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.2,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "officePanel"
+},
+{
+"tint": [
+0.6179,
+0.6922,
+0.7356
+],
+"metal": 0.2,
+"smooth": 0.9,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"alpha": 0.45,
+"name": "officeGlass"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/doorPaint_39.jpg",
+"normal": "game/doorPaint_40_n.jpg",
+"mask": "game/doorPaint_41_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "wood",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "doorPaint"
+},
+{
+"tint": [
+0.77,
+0.78,
+0.78
+],
+"metal": 1,
+"smooth": 0.86,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "chrome"
+},
+{
+"tint": [
+0.9353,
+0.9313,
+0.9071
+],
+"metal": 0,
+"smooth": 0.1,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"name": "paper"
+},
+{
+"tint": [
+0.5481,
+0.5558,
+0.5442
+],
+"metal": 0.8,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "checkerPlate"
+},
+{
+"tint": [
+0.3547,
+0.3658,
+0.3547
+],
+"metal": 0.6,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "stairSteel"
+},
+{
+"tint": [
+0.4221,
+0.4297,
+0.4372
+],
+"metal": 0,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "greyPlastic"
+},
+{
+"tint": [
+0.9555,
+0.9474,
+0.9152
+],
+"metal": 0,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": [
+1,
+0.8963,
+0.7605,
+2.4
+],
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "opal"
+},
+{
+"tint": [
+0.835,
+0.819,
+0.7712
+],
+"metal": 0,
+"smooth": 0.65,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"alpha": 0.92,
+"name": "opalOff"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.2,
+"smooth": 1,
+"base": "game/pressYellow_42.jpg",
+"normal": "game/pressYellow_43_n.jpg",
+"mask": "game/pressYellow_44_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "pressYellow"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.4,
+"base": "game/mat_45.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat"
+},
+{
+"tint": [
+0.09,
+0.09,
+0.095
+],
+"metal": 0.6,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "blackMetal"
+},
+{
+"tint": [
+0.8991,
+0.708,
+0.1631
+],
+"metal": 0,
+"smooth": 0.7,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "ceramicYellow"
+},
+{
+"tint": [
+0.6962,
+0.1596,
+0.132
+],
+"metal": 0,
+"smooth": 0.75,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "ceramicRed"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.95,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"alpha": 0.25,
+"name": "glass"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.3,
+"smooth": 0.65,
+"base": "game/mat_46.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+2,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_2"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.45,
+"smooth": 1,
+"base": "game/pressFrame_47.jpg",
+"normal": "game/pressFrame_48_n.jpg",
+"mask": "game/pressFrame_49_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.35,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "pressFrame"
+},
+{
+"tint": [
+0.33,
+0.33,
+0.34
+],
+"metal": 1,
+"smooth": 0.55,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "toolSteelDark"
+},
+{
+"tint": [
+0.6,
+0.6,
+0.6
+],
+"metal": 1,
+"smooth": 0.62,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "toolSteel"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.4,
+"smooth": 1,
+"base": "game/pressBand_50.jpg",
+"normal": "game/pressBand_51_n.jpg",
+"mask": "game/pressBand_52_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.35,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "pressBand"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.6,
+"base": "game/mat_53.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_3"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.6,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": [
+1,
+0.9216,
+0.8228,
+5
+],
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "tubeLit"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.4,
+"base": "game/mat_54.png",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"alpha": 1,
+"name": "mat_4"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.4,
+"base": "game/mat_55.png",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"alpha": 1,
+"name": "mat_5"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.4,
+"base": "game/mat_56.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"alpha": 1,
+"name": "mat_6"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.4,
+"base": "game/mat_57.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"alpha": 1,
+"name": "mat_7"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.25,
+"smooth": 1,
+"base": "game/pressFront_58.jpg",
+"normal": "game/pressFront_59_n.jpg",
+"mask": "game/pressFront_60_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.25,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "pressFront"
+},
+{
+"tint": [
+0.704,
+0.7159,
+0.7159
+],
+"metal": 0.85,
+"smooth": 0.62,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "clampBlock"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.2,
+"smooth": 1,
+"base": "game/pressCabinet_61.jpg",
+"normal": "game/pressCabinet_62_n.jpg",
+"mask": "game/pressCabinet_63_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "pressCabinet"
+},
+{
+"tint": [
+0.871,
+0.9031,
+0.9152
+],
+"metal": 0.1,
+"smooth": 0.92,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"alpha": 0.35,
+"name": "guardWindow"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.4,
+"base": "game/mat_66.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"alpha": 1,
+"name": "mat_8"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.4,
+"base": "game/mat_67.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"alpha": 1,
+"name": "mat_9"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.4,
+"base": "game/mat_68.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"alpha": 1,
+"name": "mat_10"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.8,
+"base": "game/mat_69.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": [
+1,
+1,
+1,
+0.8
+],
+"emap": "game/mat_69.jpg",
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_11"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.55,
+"base": "game/mat_70.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_12"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.85,
+"base": "game/mat_69.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": [
+1,
+1,
+1,
+0.9
+],
+"emap": "game/mat_69.jpg",
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_13"
+},
+{
+"tint": [
+0.5984,
+0.6101,
+0.614
+],
+"metal": 0.85,
+"smooth": 0.55,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_14"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/vestPlaster_72.jpg",
+"normal": "game/vestPlaster_73_n.jpg",
+"mask": "game/vestPlaster_74_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "vestPlaster"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/framePaint_75.jpg",
+"normal": "game/framePaint_76_n.jpg",
+"mask": "game/framePaint_77_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "framePaint"
+},
+{
+"tint": [
+0.9393,
+0.9353,
+0.9111
+],
+"metal": 0,
+"smooth": 0.65,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "socketWhite"
+},
+{
+"tint": [
+0.4752,
+0.3547,
+0.2883
+],
+"metal": 0,
+"smooth": 0.05,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_15"
+},
+{
+"tint": [
+0.5984,
+0.579,
+0.5442
+],
+"metal": 0,
+"smooth": 0,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_16"
+},
+{
+"tint": [
+0.4638,
+0.4486,
+0.4221
+],
+"metal": 0,
+"smooth": 0,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_17"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.05,
+"base": "game/chairFabricDark_78.jpg",
+"normal": "game/chairFabricDark_79_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "chairFabricDark"
+},
+{
+"tint": [
+0.314,
+0.4146,
+0.2956
+],
+"metal": 0.3,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_18"
+},
+{
+"tint": [
+0.075,
+0.0782,
+0.0815
+],
+"metal": 0.3,
+"smooth": 0.92,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "darkGlass"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/whiteBoard_80.jpg",
+"normal": "game/whiteBoard_81_n.jpg",
+"mask": "game/whiteBoard_82_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "whiteBoard"
+},
+{
+"tint": [
+0.9031,
+0.871,
+0.7633
+],
+"metal": 0,
+"smooth": 0.58,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "creamPlastic"
+},
+{
+"tint": [
+0.9514,
+0.9514,
+0.9353
+],
+"metal": 0,
+"smooth": 0.82,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "ceramicWhite"
+},
+{
+"tint": [
+0.5,
+0.5,
+0.5
+],
+"metal": 0,
+"smooth": 0.2,
+"base": "rubber.jpg",
+"normal": "rubber_n.jpg",
+"mask": null,
+"tile": [
+2,
+2
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "rubber"
+},
+{
+"tint": [
+0.1251,
+0.1251,
+0.1251
+],
+"metal": 0,
+"smooth": 0.15,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_19"
+},
+{
+"tint": [
+0.8469,
+0.8469,
+0.827
+],
+"metal": 0.4,
+"smooth": 0.65,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_20"
+},
+{
+"tint": [
+1,
+0.93,
+0.82
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "plywood.jpg",
+"normal": "plywood_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.4,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "pine"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.4,
+"smooth": 1,
+"base": "game/trestleBlue_86.jpg",
+"normal": "game/trestleBlue_87_n.jpg",
+"mask": "game/trestleBlue_88_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "trestleBlue"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.3,
+"smooth": 0.68,
+"base": "game/mat_89.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+-2,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_21"
+},
+{
+"tint": [
+0.9031,
+0.9111,
+0.9071
+],
+"metal": 0.4,
+"smooth": 0.7,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "sheetWhite"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.3,
+"smooth": 0.68,
+"base": "game/mat_89.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+-1.6,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_22"
+},
+{
+"tint": [
+0.62,
+0.55,
+0.47
+],
+"metal": 0,
+"smooth": 0.2,
+"base": "plywood.jpg",
+"normal": "plywood_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "dirtyPly"
+},
+{
+"tint": [
+0.72,
+0.73,
+0.74
+],
+"metal": 1,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "galvanised"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.4,
+"smooth": 1,
+"base": "game/machineGrey_94.jpg",
+"normal": "game/machineGrey_95_n.jpg",
+"mask": "game/machineGrey_96_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "machineGrey"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.2,
+"smooth": 1,
+"base": "game/machineBeige_97.jpg",
+"normal": "game/machineBeige_98_n.jpg",
+"mask": "game/machineBeige_99_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "machineBeige"
+},
+{
+"tint": [
+0.653,
+0.2701,
+0.1982
+],
+"metal": 0,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_23"
+},
+{
+"tint": [
+0.72,
+0.6,
+0.45
+],
+"metal": 0,
+"smooth": 0.12,
+"base": "plywood.jpg",
+"normal": "plywood_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "palletWood"
+},
+{
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/cardboard_103.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "cardboard"
+},
+{
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/cardboard2_104.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "cardboard2"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.9,
+"smooth": 1,
+"base": "game/coilOuter_105.jpg",
+"normal": null,
+"mask": "game/coilOuter_106_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "coilOuter"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.85,
+"smooth": 0.58,
+"base": "game/coilSide_107.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "coilSide"
+},
+{
+"tint": [
+0.55,
+0.56,
+0.57
+],
+"metal": 1,
+"smooth": 0.45,
+"base": "game/coilOuter_105.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "coilBore"
+},
+{
+"tint": [
+0.1423,
+0.1806,
+0.2231
+],
+"metal": 0.7,
+"smooth": 0.55,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "coilBand"
+},
+{
+"tint": [
+0.5519,
+0.5713,
+0.5829
+],
+"metal": 0.9,
+"smooth": 0.65,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_24"
+},
+{
+"tint": [
+0.6101,
+0.502,
+0.377
+],
+"metal": 0,
+"smooth": 0.1,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_25"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.2,
+"base": "game/mat_109.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_26"
+},
+{
+"tint": [
+0.1082,
+0.1082,
+0.1082
+],
+"metal": 0,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "cableBlack"
+},
+{
+"tint": [
+0.614,
+0.6296,
+0.6374
+],
+"metal": 0.85,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "offcutGalvDull"
+},
+{
+"tint": [
+0.8991,
+0.9071,
+0.9031
+],
+"metal": 0.35,
+"smooth": 0.7,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"name": "offcutWhite"
+},
+{
+"tint": [
+0.708,
+0.7238,
+0.7317
+],
+"metal": 0.9,
+"smooth": 0.68,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "offcutGalv"
+},
+{
+"tint": [
+0.614,
+0.6296,
+0.6374
+],
+"metal": 0.85,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"name": "offcutGalvDull_2"
+},
+{
+"tint": [
+0.9313,
+0.9313,
+0.9313
+],
+"metal": 0,
+"smooth": 0.6,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_27"
+},
+{
+"tint": [
+0.7475,
+0.0914,
+0.0914
+],
+"metal": 0,
+"smooth": 0.6,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_28"
+},
+{
+"tint": [
+0.875,
+0.4146,
+0.0981
+],
+"metal": 0,
+"smooth": 0.45,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "cableOrange"
+},
+{
+"tint": [
+0.6962,
+0.1666,
+0.1388
+],
+"metal": 0,
+"smooth": 0.55,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "hoseRed"
+},
+{
+"tint": [
+0.8991,
+0.9071,
+0.9031
+],
+"metal": 0.35,
+"smooth": 0.7,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "offcutWhite_2"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.4,
+"smooth": 1,
+"base": "game/viseGrey_110.jpg",
+"normal": "game/viseGrey_111_n.jpg",
+"mask": "game/viseGrey_112_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "viseGrey"
+},
+{
+"tint": [
+0.0948,
+0.0948,
+0.0948
+],
+"metal": 0,
+"smooth": 0.6,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_29"
+},
+{
+"tint": [
+0.1423,
+0.4752,
+0.4829
+],
+"metal": 0,
+"smooth": 0.58,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "toolBodyTeal"
+},
+{
+"tint": [
+0.132,
+0.1354,
+0.1388
+],
+"metal": 0,
+"smooth": 0.15,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "overmold"
+},
+{
+"tint": [
+0.66,
+0.67,
+0.68
+],
+"metal": 1,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "aluCast"
+},
+{
+"tint": [
+0.4221,
+0.4372,
+0.4486
+],
+"metal": 0.9,
+"smooth": 0.65,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"name": "guardSteel"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.2,
+"base": "game/cutDisc_113.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "cutDisc"
+},
+{
+"tint": [
+0.8469,
+0.6413,
+0.1457
+],
+"metal": 0,
+"smooth": 0.58,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "toolBodyYellow"
+},
+{
+"tint": [
+0.835,
+0.863,
+0.875
+],
+"metal": 0,
+"smooth": 0.9,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"alpha": 0.5,
+"name": "mat_30"
+},
+{
+"tint": [
+1,
+0.9,
+0.75
+],
+"metal": 0,
+"smooth": 0.35,
+"base": "wood.jpg",
+"normal": "wood_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "woodHandle"
+},
+{
+"tint": [
+0.704,
+0.1735,
+0.1423
+],
+"metal": 0,
+"smooth": 0.55,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "toolBodyRed"
+},
+{
+"tint": [
+0.9393,
+0.7633,
+0.1217
+],
+"metal": 0,
+"smooth": 0.65,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "tapeYellow"
+},
+{
+"tint": [
+0.8469,
+0.8429,
+0.819
+],
+"metal": 0,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_31"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.15,
+"base": "game/pegboard_117.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "pegboard"
+},
+{
+"tint": [
+0.827,
+0.1457,
+0.1457
+],
+"metal": 0,
+"smooth": 0.7,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_32"
+},
+{
+"tint": [
+0.875,
+0.6218,
+0.0914
+],
+"metal": 0,
+"smooth": 0.7,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_33"
+},
+{
+"tint": [
+0.1457,
+0.3176,
+0.7475
+],
+"metal": 0,
+"smooth": 0.7,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_34"
+},
+{
+"tint": [
+0.1457,
+0.6218,
+0.3176
+],
+"metal": 0,
+"smooth": 0.7,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_35"
+},
+{
+"tint": [
+0.0948,
+0.0948,
+0.0948
+],
+"metal": 0,
+"smooth": 0.7,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_36"
+},
+{
+"tint": [
+0.6,
+0.61,
+0.62
+],
+"metal": 1,
+"smooth": 0.6,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "clampBar"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.4,
+"smooth": 1,
+"base": "game/clampJaw_118.jpg",
+"normal": "game/clampJaw_119_n.jpg",
+"mask": "game/clampJaw_120_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "clampJaw"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.3,
+"smooth": 1,
+"base": "game/skipPaint_121.jpg",
+"normal": "game/skipPaint_122_n.jpg",
+"mask": "game/skipPaint_123_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "skipPaint"
+},
+{
+"tint": [
+0.708,
+0.7238,
+0.7317
+],
+"metal": 0.9,
+"smooth": 0.68,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"name": "offcutGalv_2"
+},
+{
+"tint": [
+0.875,
+0.3883,
+0.132
+],
+"metal": 0,
+"smooth": 0.55,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "reelOrange"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.5,
+"base": "game/reelLabel_124.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "reelLabel"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.4,
+"smooth": 1,
+"base": "game/trolleyRed_125.jpg",
+"normal": "game/trolleyRed_126_n.jpg",
+"mask": "game/trolleyRed_127_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "trolleyRed"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/lino_128.jpg",
+"normal": "game/lino_129_n.jpg",
+"mask": "game/lino_130_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "lino"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/officeInnerWall_131.jpg",
+"normal": "game/officeInnerWall_132_n.jpg",
+"mask": "game/officeInnerWall_133_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.2,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "officeInnerWall"
+},
+{
+"tint": [
+0.3547,
+0.3361,
+0.3029
+],
+"metal": 0,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "skirting"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.4,
+"smooth": 1,
+"base": "game/cabinetGrey_134.jpg",
+"normal": "game/cabinetGrey_135_n.jpg",
+"mask": "game/cabinetGrey_136_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.15,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "cabinetGrey"
+},
+{
+"tint": [
+0.7832,
+0.6296,
+0.17
+],
+"metal": 0,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "binder_c9a227"
+},
+{
+"tint": [
+0.1806,
+0.314,
+0.5558
+],
+"metal": 0,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "binder_2a4f8f"
+},
+{
+"tint": [
+0.6218,
+0.1735,
+0.1735
+],
+"metal": 0,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "binder_a02828"
+},
+{
+"tint": [
+0.2737,
+0.2737,
+0.2737
+],
+"metal": 0,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "binder_444"
+},
+{
+"tint": [
+0.1982,
+0.4184,
+0.2375
+],
+"metal": 0,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "binder_2f6b3a"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.75,
+"base": "game/mat_137.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_37"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/mat_138.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_38"
+},
+{
+"tint": [
+0.1048,
+0.1048,
+0.1048
+],
+"metal": 0,
+"smooth": 0.65,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "leatherJacket"
+},
+{
+"tint": [
+0.75,
+0.6,
+0.5
+],
+"metal": 0,
+"smooth": 0.45,
+"base": "wood.jpg",
+"normal": "wood_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "deskTop"
+},
+{
+"tint": [
+0.132,
+0.132,
+0.1354
+],
+"metal": 0,
+"smooth": 0.75,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "ceramicBlack"
+},
+{
+"tint": [
+0.5365,
+0.3547,
+0.2089
+],
+"metal": 0,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "wood",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "stampWood"
+},
+{
+"tint": [
+0.1526,
+0.5288,
+1.0
+],
+"metal": 0,
+"smooth": 0,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": [
+0.016,
+0.2462,
+1,
+3
+],
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "pcLed"
+},
+{
+"tint": [
+0.6374,
+0.3547,
+0.2375
+],
+"metal": 0,
+"smooth": 0.2,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "terracotta"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0,
+"base": "game/mat_142.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": [
+1,
+1,
+1,
+0.75
+],
+"emap": "game/mat_142.jpg",
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_39"
+},
+{
+"tint": [
+0.4752,
+0.4372,
+0.281
+],
+"metal": 0,
+"smooth": 0.1,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "deadCactus"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.05,
+"base": "game/chairFabric_143.jpg",
+"normal": "game/chairFabric_144_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "chairFabric"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/storageWall_145.jpg",
+"normal": "game/storageWall_146_n.jpg",
+"mask": "game/storageWall_147_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "storageWall"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.55,
+"smooth": 1,
+"base": "game/steelDoor_148.jpg",
+"normal": "game/steelDoor_149_n.jpg",
+"mask": "game/steelDoor_150_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "wood",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "steelDoor"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.4,
+"smooth": 1,
+"base": "game/rackBlue_151.jpg",
+"normal": "game/rackBlue_152_n.jpg",
+"mask": "game/rackBlue_153_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "rackBlue"
+},
+{
+"tint": [
+0.6023,
+0.1285,
+0.1115
+],
+"metal": 0.6,
+"smooth": 0.65,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "tinRed"
+},
+{
+"tint": [
+0.6179,
+0.7633,
+0.9071
+],
+"metal": 0,
+"smooth": 0.6,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "filmRoll"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/roomsBlockExt_154.jpg",
+"normal": "game/roomsBlockExt_155_n.jpg",
+"mask": "game/roomsBlockExt_156_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "roomsBlockExt"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/wcPlaster_157.jpg",
+"normal": "game/wcPlaster_158_n.jpg",
+"mask": "game/wcPlaster_159_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "wcPlaster"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.5,
+"base": "game/tileFloor_160.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "tileFloor"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.7,
+"base": "game/tileBeige_161.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "tileBeige"
+},
+{
+"tint": [
+0.8469,
+0.819,
+0.7554
+],
+"metal": 0,
+"smooth": 0.75,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "sinkInner"
+},
+{
+"tint": [
+0.7832,
+0.819,
+0.835
+],
+"metal": 1,
+"smooth": 0.96,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mirror"
+},
+{
+"tint": [
+0.2231,
+0.6962,
+0.2956
+],
+"metal": 0,
+"smooth": 0.65,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "greenLid"
+},
+{
+"tint": [
+0.4146,
+0.5984,
+0.835
+],
+"metal": 0,
+"smooth": 0.92,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"alpha": 0.55,
+"name": "blueBottle"
+},
+{
+"tint": [
+0.6023,
+0.7633,
+0.2375
+],
+"metal": 0,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"name": "bucketGreen"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.75,
+"base": "game/tileWhite_162.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "tileWhite"
+},
+{
+"tint": [
+0.9071,
+0.8589,
+0.7554
+],
+"metal": 0,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"alpha": 0.85,
+"name": "showerCurtain"
+},
+{
+"tint": [
+0.132,
+0.132,
+0.1388
+],
+"metal": 0,
+"smooth": 0.05,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "robeBlack"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0,
+"base": "game/towelBlue_163.jpg",
+"normal": "game/towelBlue_164_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "towelBlue"
+},
+{
+"tint": [
+0.2411,
+0.2124,
+0.1876
+],
+"metal": 0,
+"smooth": 0,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "doormat"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/hoursSign_165.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "hoursSign"
+},
+{
+"tint": [
+0.8,
+0.65,
+0.5
+],
+"metal": 0,
+"smooth": 0.4,
+"base": "wood.jpg",
+"normal": "wood_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "railWood"
+},
+{
+"tint": [
+0.8429,
+0.875,
+0.1492
+],
+"metal": 0,
+"smooth": 0.3,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": [
+0.0232,
+0.0252,
+0,
+1
+],
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "hiVis"
+},
+{
+"tint": [
+0.6844,
+0.5365,
+0.2375
+],
+"metal": 0.9,
+"smooth": 0.65,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "brass"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.4,
+"base": "game/storageSign_169.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "storageSign"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.6,
+"base": "game/wcSign_170.png",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "wcSign"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.45,
+"smooth": 1,
+"base": "game/frontDoor_171.jpg",
+"normal": "game/frontDoor_172_n.jpg",
+"mask": "game/frontDoor_173_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "wood",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "frontDoor"
+},
+{
+"tint": [
+0.5365,
+0.5173,
+0.4829
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/gravel_174.jpg",
+"normal": "game/gravel_175_n.jpg",
+"mask": "game/gravel_176_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "gravel"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/benchTop_177.jpg",
+"normal": "game/benchTop_178_n.jpg",
+"mask": "game/benchTop_179_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "wood",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "benchTop"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.5,
+"smooth": 1,
+"base": "game/benchFrame_180.jpg",
+"normal": "game/benchFrame_181_n.jpg",
+"mask": "game/benchFrame_182_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "wood",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "benchFrame"
+},
+{
+"tint": [
+0.1876,
+0.314,
+0.5211
+],
+"metal": 0,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "drawerHousing"
+},
+{
+"tint": [
+0.7435,
+0.819,
+0.8429
+],
+"metal": 0,
+"smooth": 0.85,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"alpha": 0.5,
+"name": "drawerClear"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/lbl_M6_183.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "lbl_M6"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/lbl_M8_184.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "lbl_M8"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/lbl_M10_185.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "lbl_M10"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/lbl_M12_186.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "lbl_M12"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/lbl__6_187.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "lbl__6"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/lbl__8_188.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "lbl__8"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/lbl_189.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "lbl"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/lbl_M5_190.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "lbl_M5"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/lbl__4_40_191.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "lbl__4_40"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/lbl__5_60_192.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "lbl__5_60"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/lbl__6_193.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "lbl__6_2"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/lbl__8_194.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "lbl__8_2"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/lbl__4_2_16_195.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "lbl__4_2_16"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/lbl__4_8_19_196.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "lbl__4_8_19"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/lbl__4_8_35_197.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "lbl__4_8_35"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/lbl__4_10_198.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "lbl__4_10"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.5,
+"smooth": 0.6,
+"base": "game/ruler1_203.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "ruler1"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.5,
+"smooth": 0.6,
+"base": "game/ruler0_5_204.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "ruler0_5"
+},
+{
+"tint": [
+0.1806,
+0.1806,
+0.1806
+],
+"metal": 0,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "squareStock"
+},
+{
+"tint": [
+0.1423,
+0.2519,
+0.5442
+],
+"metal": 0,
+"smooth": 0.55,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "punchCase"
+},
+{
+"tint": [
+0.1526,
+0.1526,
+0.1526
+],
+"metal": 0,
+"smooth": 0,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "foam"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.4,
+"base": "game/punchLabel_205.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "punchLabel"
+},
+{
+"tint": [
+0.3066,
+0.4184,
+0.3361
+],
+"metal": 0.4,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "viceGrey"
+},
+{
+"tint": [
+0.6101,
+0.5558,
+0.4676
+],
+"metal": 0,
+"smooth": 0.15,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "wood",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mdf"
+},
+{
+"tint": [
+0.1806,
+0.1806,
+0.1806
+],
+"metal": 0,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "squareStock2"
+},
+{
+"tint": [
+0.1806,
+0.1492,
+0.132
+],
+"metal": 0,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "wood",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "spkWood"
+},
+{
+"tint": [
+0.1048,
+0.1048,
+0.1048
+],
+"metal": 0,
+"smooth": 0.1,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "spkGrille"
+},
+{
+"tint": [
+0.0815,
+0.0815,
+0.0815
+],
+"metal": 0,
+"smooth": 0.3,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "cone"
+},
+{
+"tint": [
+0.5442,
+0.5558,
+0.5713
+],
+"metal": 0.7,
+"smooth": 0.65,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "hifiSilver"
+},
+{
+"tint": [
+0.1354,
+0.1388,
+0.1457
+],
+"metal": 0.15,
+"smooth": 0.55,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "hifiPlastic"
+},
+{
+"tint": [
+0.1806,
+0.1982,
+0.2303
+],
+"metal": 0.3,
+"smooth": 0.9,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"alpha": 0.8,
+"name": "cdLidTint"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.6,
+"base": "game/cdLabel_206.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "cdLabel"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.7,
+"base": "game/mat_207.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": [
+1,
+1,
+1,
+0.9
+],
+"emap": "game/mat_207.jpg",
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_40"
+},
+{
+"tint": [
+0.1082,
+0.1115,
+0.1251
+],
+"metal": 0,
+"smooth": 0.8,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "wood",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"alpha": 0.85,
+"name": "deckDoor"
+},
+{
+"tint": [
+0.5984,
+0.2411,
+0.1806
+],
+"metal": 0,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "cassette"
+},
+{
+"tint": [
+0.2124,
+0.0,
+0.0
+],
+"metal": 0,
+"smooth": 0,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": [
+1,
+0.016,
+0,
+0.4
+],
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "powerLed"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.6,
+"base": "game/hifiBrand_208.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "hifiBrand"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.2,
+"base": "game/slitSign_209.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "slitSign"
+},
+{
+"tint": [
+0.1423,
+0.1806,
+0.2231
+],
+"metal": 0.6,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_41"
+},
+{
+"tint": [
+0.1423,
+0.314,
+0.5442
+],
+"metal": 0.35,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "cidanBlue"
+},
+{
+"tint": [
+0.7832,
+0.7951,
+0.7832
+],
+"metal": 0.3,
+"smooth": 0.45,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "cidanGrey"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.5,
+"base": "game/cidanBadge_210.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "cidanBadge"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0,
+"base": "game/mat_211.png",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": [
+1,
+1,
+1,
+0.8
+],
+"emap": "game/mat_211.png",
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_42"
+},
+{
+"tint": [
+0.6569,
+0.6726,
+0.6844
+],
+"metal": 0.95,
+"smooth": 0.72,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "coilSteel"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.3,
+"smooth": 1,
+"base": "game/machineGreen_212.jpg",
+"normal": "game/machineGreen_213_n.jpg",
+"mask": "game/machineGreen_214_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "machineGreen"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0,
+"base": "game/mat_215.png",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": [
+1,
+1,
+1,
+0.85
+],
+"emap": "game/mat_215.png",
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_43"
+},
+{
+"tint": [
+0.3658,
+0.3845,
+0.3733
+],
+"metal": 0.7,
+"smooth": 0.45,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "tubSteel"
+},
+{
+"tint": [
+0.891,
+0.8991,
+0.891
+],
+"metal": 0.2,
+"smooth": 0.55,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "truckWhite"
+},
+{
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 0.5,
+"base": "game/truckLogo_216.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "truckLogo"
+},
+{
+"tint": [
+0.1354,
+0.314,
+0.4752
+],
+"metal": 0.3,
+"smooth": 0.65,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "truckCab"
+},
+{
+"tint": [
+0.075,
+0.0881,
+0.0981
+],
+"metal": 0.3,
+"smooth": 0.94,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "carGlass2"
+},
+{
+"tint": [
+0.9071,
+0.9272,
+0.9393
+],
+"metal": 0.3,
+"smooth": 0.9,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "truckLight"
+},
+{
+"tint": [
+0.5984,
+0.0914,
+0.0914
+],
+"metal": 0,
+"smooth": 0.7,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": [
+0.0802,
+0,
+0,
+1
+],
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "taillight2"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.25,
+"base": "game/mat_217.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_44"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.25,
+"base": "game/mat_218.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_45"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.25,
+"base": "game/mat_219.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_46"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.25,
+"base": "game/mat_220.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_47"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.25,
+"base": "game/mat_221.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_48"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.25,
+"base": "game/mat_222.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_49"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.6,
+"base": "game/mat_223.png",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_50"
+},
+{
+"tint": [
+0.704,
+0.1457,
+0.1251
+],
+"metal": 0.25,
+"smooth": 0.68,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_51"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.5,
+"base": "game/mat_224.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_52"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.1,
+"base": "game/mat_225.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "mat_53"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.1,
+"base": "game/mat_226.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "mat_54"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.1,
+"base": "game/mat_227.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "mat_55"
+},
+{
+"tint": [
+0.132,
+0.3435,
+0.7633
+],
+"metal": 0.3,
+"smooth": 0.6,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_56"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/mat_228.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_57"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.5,
+"base": "game/mat_229.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_58"
+},
+{
+"tint": [
+0.6844,
+0.5365,
+0.3398
+],
+"metal": 0,
+"smooth": 0.05,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_59"
+},
+{
+"tint": [
+0.7633,
+0.1115,
+0.132
+],
+"metal": 0,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "redBox"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/garment_pile_230.jpg",
+"normal": "game/garment_pile_231_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.8,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "garment_pile"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/garment_plaid_232.jpg",
+"normal": "game/garment_plaid_233_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.8,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "garment_plaid"
+},
+{
+"tint": [
+0.2411,
+0.1982,
+0.1631
+],
+"metal": 0,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "leatherBoot"
+},
+{
+"tint": [
+0.2993,
+0.3066,
+0.314
+],
+"metal": 0,
+"smooth": 0.25,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "bootGrey"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/garment_redgrey_234.jpg",
+"normal": "game/garment_redgrey_235_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.8,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "garment_redgrey"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/garment_navy_236.jpg",
+"normal": "game/garment_navy_237_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.8,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "garment_navy"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/garment_grey_238.jpg",
+"normal": "game/garment_grey_239_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.8,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "garment_grey"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/garment_white_240.jpg",
+"normal": "game/garment_white_241_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.8,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "garment_white"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/garment_olive_242.jpg",
+"normal": "game/garment_pile_231_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.8,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "garment_olive"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/garment_parka_244.jpg",
+"normal": "game/garment_plaid_233_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.8,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "garment_parka"
+},
+{
+"tint": [
+0.3547,
+0.2555,
+0.1806
+],
+"metal": 0,
+"smooth": 0.1,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"name": "hatFelt"
+},
+{
+"tint": [
+0.9111,
+0.9111,
+0.8991
+],
+"metal": 0,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "cable"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/garment_black2_246.jpg",
+"normal": "game/garment_black2_247_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.8,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "garment_black2"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/garment_blackhv_248.jpg",
+"normal": "game/garment_blackhv_249_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.8,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "garment_blackhv"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/garment_trousers_250.jpg",
+"normal": "game/garment_trousers_251_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.8,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "garment_trousers"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/garment_overall_252.jpg",
+"normal": "game/garment_overall_253_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.8,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "garment_overall"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/garment_hivis_254.jpg",
+"normal": "game/garment_hivis_255_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.8,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "garment_hivis"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/floor_256.jpg",
+"normal": "game/floor_257_n.jpg",
+"mask": "game/floor_258_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.9,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "floor"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/ceiling_259.jpg",
+"normal": "game/ceiling_260_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "ceiling"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.12,
+"base": "game/wall_12_261.jpg",
+"normal": "game/wall_12_262_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.5,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "wall_12"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.12,
+"base": "game/wall_13_263.jpg",
+"normal": "game/wall_13_264_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.5,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "wall_13"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.12,
+"base": "game/wall_14_265.jpg",
+"normal": "game/wall_14_266_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.5,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "wall_14"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.12,
+"base": "game/wall_15_267.jpg",
+"normal": "game/wall_15_268_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.5,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "wall_15"
+},
+{
+"tint": [
+0.0782,
+0.0782,
+0.0782
+],
+"metal": 0,
+"smooth": 0,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_60"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.7,
+"base": "game/marble_269.jpg",
+"normal": "game/marble_270_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "marble"
+},
+{
+"tint": [
+0.4335,
+0.4524,
+0.4676
+],
+"metal": 0,
+"smooth": 0.2,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_61"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/stepFace_271.jpg",
+"normal": "game/stepFace_272_n.jpg",
+"mask": "game/stepFace_273_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "stepFace"
+},
+{
+"tint": [
+0.4259,
+0.441,
+0.4524
+],
+"metal": 0,
+"smooth": 0.25,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_62"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/lockerPaintSide_274.jpg",
+"normal": "game/lockerPaintSide_275_n.jpg",
+"mask": "game/lockerPaintSide_276_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "lockerPaintSide"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/garment_lockerCoatA_277.jpg",
+"normal": "game/garment_lockerCoatA_278_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.8,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "garment_lockerCoatA"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "game/garment_lockerCoatB_279.jpg",
+"normal": "game/garment_lockerCoatA_278_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.8,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "garment_lockerCoatB"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.2,
+"base": "game/backpackBlack_281.jpg",
+"normal": "game/backpackBlack_282_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "backpackBlack"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/lockerPaint_283.jpg",
+"normal": "game/lockerPaint_284_n.jpg",
+"mask": "game/lockerPaint_285_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "lockerPaint"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/mat_286.png",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"alpha": 0.18,
+"name": "mat_63"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0,
+"base": "game/towelBlue_163.jpg",
+"normal": "game/towelBlue_164_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "towelBlue_2"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/mat_287.png",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"alpha": 0.18,
+"name": "mat_64"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/mat_288.png",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"alpha": 0.95,
+"name": "mat_65"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.3,
+"base": "game/mat_289.png",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"alpha": 0.95,
+"name": "mat_66"
+},
+{
+"tint": [
+0.8991,
+0.8589,
+0.7435
+],
+"metal": 0,
+"smooth": 0.6,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "cooler"
+},
+{
+"tint": [
+0.2483,
+0.3621,
+0.5211
+],
+"metal": 0,
+"smooth": 0.7,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "ceramicBlue"
+},
+{
+"tint": [
+0.5365,
+0.7159,
+0.9071
+],
+"metal": 0,
+"smooth": 0.95,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"alpha": 0.35,
+"name": "water"
+},
+{
+"tint": [
+0.875,
+0.8429,
+0.7951
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/beechLaminate_290.jpg",
+"normal": "game/beechLaminate_291_n.jpg",
+"mask": "game/beechLaminate_292_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.15,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "beechLaminate"
+},
+{
+"tint": [
+0.2956,
+0.2483,
+0.1947
+],
+"metal": 0,
+"smooth": 0.85,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"alpha": 0.88,
+"name": "jarDark"
+},
+{
+"tint": [
+0.7792,
+0.7198,
+0.5365
+],
+"metal": 0,
+"smooth": 0.85,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"alpha": 0.85,
+"name": "honey"
+},
+{
+"tint": [
+0.8429,
+0.8429,
+0.8429
+],
+"metal": 0,
+"smooth": 0.6,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"alpha": 0.85,
+"name": "mat_67"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/leather_293.jpg",
+"normal": "game/leather_294_n.jpg",
+"mask": "game/leather_295_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.6,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "leather"
+},
+{
+"tint": [
+0.9474,
+0.8991,
+0.8509
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/pineTop_296.jpg",
+"normal": "game/pineTop_297_n.jpg",
+"mask": "game/pineTop_298_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 0.35,
+"detail": "wood",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "pineTop"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0,
+"base": "game/knitBrown_299.jpg",
+"normal": "game/knitBrown_300_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "knitBrown"
+},
+{
+"tint": [
+0.6062,
+0.7554,
+0.8589
+],
+"metal": 0,
+"smooth": 0.1,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"name": "maskBlue"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0,
+"base": "game/knitOlive_301.jpg",
+"normal": "game/knitOlive_302_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "knitOlive"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.2,
+"base": "game/backpackOrange_303.jpg",
+"normal": "game/backpackOrange_304_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "backpackOrange"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 1,
+"base": "game/greenLaminate_305.jpg",
+"normal": null,
+"mask": "game/greenLaminate_306_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "greenLaminate"
+},
+{
+"tint": [
+0.7832,
+0.6922,
+0.4146
+],
+"metal": 0.6,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "yellowLeg"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.6,
+"base": "game/mat_307.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_68"
+},
+{
+"tint": [
+0.8991,
+0.9232,
+0.9353
+],
+"metal": 0,
+"smooth": 0.38,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0.2,
+"alpha": 0.72,
+"name": "mat_69"
+},
+{
+"tint": [
+0.871,
+0.9152,
+0.9474
+],
+"metal": 0,
+"smooth": 0.95,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"alpha": 0.35,
+"name": "mat_70"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.4,
+"base": "game/mat_308.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_71"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.92,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 1,
+"alpha": 0.3,
+"name": "mat_72"
+},
+{
+"tint": [
+0.7198,
+0.3176,
+0.4146
+],
+"metal": 0,
+"smooth": 0.25,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_73"
+},
+{
+"tint": [
+0.7159,
+0.5597,
+0.1947
+],
+"metal": 0.8,
+"smooth": 0.65,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_74"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.2,
+"base": "game/mat_309.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "mat_75"
+},
+{
+"tint": [
+0.9474,
+0.9636,
+0.8991
+],
+"metal": 0,
+"smooth": 0.94,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 1,
+"alpha": 0.28,
+"name": "mat_76"
+},
+{
+"tint": [
+0.7752,
+0.7832,
+0.5365
+],
+"metal": 0,
+"smooth": 0.9,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"alpha": 0.45,
+"name": "mat_77"
+},
+{
+"tint": [
+0.2555,
+0.3547,
+0.1526
+],
+"metal": 0,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_78"
+},
+{
+"tint": [
+0.3621,
+0.4297,
+0.1876
+],
+"metal": 0,
+"smooth": 0.1,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_79"
+},
+{
+"tint": [
+0.7832,
+0.7832,
+0.7633
+],
+"metal": 0.85,
+"smooth": 0.7,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_80"
+},
+{
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 0.22,
+"base": "asphalt.jpg",
+"normal": "asphalt_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "concrete",
+"dtile": 24,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "asphalt"
+},
+{
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "grass.jpg",
+"normal": "grass_n.jpg",
+"mask": null,
+"tile": [
+90,
+48
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": [
+1.0227,
+1.0732,
+1.1554,
+0.234
+],
+"emap": "game/fieldGrass_313.jpg",
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "fieldGrass"
+},
+{
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "grass.jpg",
+"normal": "grass_n.jpg",
+"mask": null,
+"tile": [
+42,
+30
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": [
+1.0227,
+1.0732,
+1.1554,
+0.234
+],
+"emap": "game/fieldGrass_313.jpg",
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "fieldGrass2"
+},
+{
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "grass.jpg",
+"normal": "grass_n.jpg",
+"mask": null,
+"tile": [
+13,
+8.5
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": [
+1.0227,
+1.0732,
+1.1554,
+0.234
+],
+"emap": "game/fieldGrass_313.jpg",
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "fieldGrass3"
+},
+{
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "soil.jpg",
+"normal": "soil_n.jpg",
+"mask": null,
+"tile": [
+5.5,
+3.3
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "soil"
+},
+{
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 0.08,
+"base": "soil.jpg",
+"normal": "soil_n.jpg",
+"mask": null,
+"tile": [
+1,
+6
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "soilRow"
+},
+{
+"tint": [
+0.1841,
+0.2018,
+0.216
+],
+"metal": 0.2,
+"smooth": 0.97,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"alpha": 0.75,
+"name": "puddle"
+},
+{
+"tint": [
+0.95,
+0.92,
+0.88
+],
+"metal": 0,
+"smooth": 0.12,
+"base": "bricks.jpg",
+"normal": "bricks_n.jpg",
+"mask": null,
+"tile": [
+35,
+6.8
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "extWall"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.5,
+"smooth": 0.5,
+"base": "game/fenceWire_318.png",
+"normal": null,
+"mask": null,
+"tile": [
+34,
+24
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "cutout",
+"cut": 0.4,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "fenceWire"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0.4,
+"base": "game/horseradishLeaf_319.png",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "cutout",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"rot": 0,
+"name": "horseradishLeaf"
+},
+{
+"tint": [
+0.55,
+0.5,
+0.45
+],
+"metal": 0,
+"smooth": 0.1,
+"base": "wood.jpg",
+"normal": "wood_n.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "yardWood"
+},
+{
+"tint": [
+0.9704,
+0.9273,
+0.8134
+],
+"metal": 0,
+"smooth": 0,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "concrete",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "farmWall"
+},
+{
+"tint": [
+0.503,
+0.2171,
+0.1752
+],
+"metal": 0,
+"smooth": 0.1,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "farmRoof"
+},
+{
+"tint": [
+0.7375,
+0.7283,
+0.7254
+],
+"metal": 0,
+"smooth": 0,
+"base": "game/mat_320.png",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "cutout",
+"cut": 0.35,
+"two": true,
+"coat": 0,
+"rot": 0,
+"unlit": true,
+"name": "mat_81"
+},
+{
+"tint": [
+0.7375,
+0.7283,
+0.7254
+],
+"metal": 0,
+"smooth": 0,
+"base": "game/mat_321.png",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "cutout",
+"cut": 0.35,
+"two": true,
+"coat": 0,
+"rot": 0,
+"unlit": true,
+"name": "mat_82"
+},
+{
+"tint": [
+0.7375,
+0.7283,
+0.7254
+],
+"metal": 0,
+"smooth": 0,
+"base": "game/mat_322.png",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "cutout",
+"cut": 0.35,
+"two": true,
+"coat": 0,
+"rot": 0,
+"unlit": true,
+"name": "mat_83"
+},
+{
+"tint": [
+0.7375,
+0.7283,
+0.7254
+],
+"metal": 0,
+"smooth": 0,
+"base": "game/mat_323.png",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "cutout",
+"cut": 0.35,
+"two": true,
+"coat": 0,
+"rot": 0,
+"unlit": true,
+"name": "mat_84"
+},
+{
+"tint": [
+0.1382,
+0.1382,
+0.1504
+],
+"metal": 0,
+"smooth": 0.05,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "scareShirt"
+},
+{
+"tint": [
+0.8465,
+0.7289,
+0.5076
+],
+"metal": 0,
+"smooth": 0,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "fabric",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "sack"
+},
+{
+"tint": [
+0.2856,
+0.1139,
+0.126
+],
+"metal": 0.4,
+"smooth": 0.6,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0.7,
+"name": "carPaint"
+},
+{
+"tint": [
+0.0901,
+0.106,
+0.118
+],
+"metal": 0.3,
+"smooth": 0.94,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "carGlass"
+},
+{
+"tint": [
+0.871,
+0.8991,
+0.9152
+],
+"metal": 0.4,
+"smooth": 0.92,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "headlight"
+},
+{
+"tint": [
+0.4752,
+0.0782,
+0.0782
+],
+"metal": 0,
+"smooth": 0.8,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "taillight"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0,
+"smooth": 0,
+"base": "game/plate_324.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": [
+0.6818,
+0.7155,
+0.7703,
+0.234
+],
+"emap": "game/plate_324.jpg",
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "plate"
+},
+{
+"tint": [
+0.4297,
+0.4524,
+0.4676
+],
+"metal": 0.9,
+"smooth": 0.65,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_85"
+},
+{
+"tint": [
+0.8469,
+0.6413,
+0.1457
+],
+"metal": 0.3,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_86"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.2,
+"smooth": 1,
+"base": "game/forkOrange2_325.jpg",
+"normal": "game/forkOrange2_326_n.jpg",
+"mask": "game/forkOrange2_327_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "forkOrange2"
+},
+{
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"metal": 0.4,
+"smooth": 1,
+"base": "game/forkGrey2_328.jpg",
+"normal": "game/forkGrey2_329_n.jpg",
+"mask": "game/forkGrey2_330_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"rot": 0,
+"name": "forkGrey2"
+},
+{
+"tint": [
+0.5519,
+0.1596,
+0.2018
+],
+"metal": 0.4,
+"smooth": 0.6,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "paint",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "lpgRed"
+},
+{
+"tint": [
+0.1115,
+0.1149,
+0.1183
+],
+"metal": 0,
+"smooth": 0.7,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "dash"
+},
+{
+"tint": [
+0.6179,
+0.6844,
+0.7159
+],
+"metal": 0.9,
+"smooth": 0.9,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mirror_2"
+},
+{
+"tint": [
+0.1841,
+0.1806,
+0.1735
+],
+"metal": 0,
+"smooth": 0.1,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "tyre2"
+},
+{
+"tint": [
+0.7159,
+0.7159,
+0.6922
+],
+"metal": 0.7,
+"smooth": 0.6,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "rim"
+},
+{
+"tint": [
+0.4146,
+0.1082,
+0.0914
+],
+"metal": 0,
+"smooth": 0.6,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "fkRearOff"
+},
+{
+"tint": [
+0.7752,
+0.4752,
+0.1251
+],
+"metal": 0,
+"smooth": 0.7,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "beaconOff"
+},
+{
+"tint": [
+0.7554,
+0.2375,
+0.1806
+],
+"metal": 0,
+"smooth": 0.6,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "knob"
+},
+{
+"tint": [
+0.5365,
+0.5597,
+0.5829
+],
+"metal": 0.8,
+"smooth": 0.65,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": true,
+"coat": 0,
+"name": "mat_87"
+},
+{
+"tint": [
+0.1841,
+0.4335,
+0.7435
+],
+"metal": 0,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_88"
+},
+{
+"tint": [
+0.9474,
+0.7554,
+0.1251
+],
+"metal": 0,
+"smooth": 0.65,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"name": "mat_89"
+},
+{
+"tint": [
+0.8991,
+0.9232,
+0.9353
+],
+"metal": 0,
+"smooth": 0.4,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "plastic",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"alpha": 0.7,
+"name": "mat_90"
+}
+]

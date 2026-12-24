@@ -1,0 +1,5 @@
+* -text
+*.mxw binary
+*.mxc binary
+*.bytes binary
+*.dll binary

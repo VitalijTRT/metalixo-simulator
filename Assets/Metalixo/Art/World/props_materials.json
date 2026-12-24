@@ -1,0 +1,938 @@
+[
+{
+"name": "p_hammer",
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 1,
+"base": "props/Hammer_Albedo.jpg",
+"normal": "props/Hammer_Normal.jpg",
+"mask": "props/Hammer_MetallicOcculusionSmoothness.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_jigsaw",
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 1,
+"base": "props/Jigsaw_Albedo.jpg",
+"normal": "props/Jigsaw_Normal.jpg",
+"mask": "props/Jigsaw_MetallicOcculusionSmoothness.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_metal_dark",
+"tint": [
+0.35,
+0.35,
+0.36
+],
+"metal": 1,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_safetyhat",
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 1,
+"base": "props/SafetyHat_Albedo.jpg",
+"normal": "props/SafetyHat_Normal.jpg",
+"mask": "props/SafetyHat_MetallicOcculusionSmoothness.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_plastic_black",
+"tint": [
+0.06,
+0.06,
+0.065
+],
+"metal": 0,
+"smooth": 0.45,
+"base": null,
+"normal": "props/Plastic_Normal.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_plastic_yellow",
+"tint": [
+0.95,
+0.68,
+0.08
+],
+"metal": 0,
+"smooth": 0.45,
+"base": null,
+"normal": "props/Plastic_Normal.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_transparent",
+"tint": [
+0.95,
+0.93,
+0.86
+],
+"metal": 0,
+"smooth": 0.93,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "transparent",
+"cut": 0.5,
+"two": false,
+"coat": 0,
+"alpha": 0.18
+},
+{
+"name": "p_elastic",
+"tint": [
+0.09,
+0.09,
+0.1
+],
+"metal": 0,
+"smooth": 0.2,
+"base": null,
+"normal": "props/Elastic_Normal.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_metal_blue",
+"tint": [
+0.1,
+0.34,
+0.66
+],
+"metal": 0.6,
+"smooth": 0.6,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_plastic_white",
+"tint": [
+0.88,
+0.88,
+0.86
+],
+"metal": 0,
+"smooth": 0.5,
+"base": null,
+"normal": "props/Plastic_Normal.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_liquid",
+"tint": [
+0.75,
+0.9,
+0.2
+],
+"metal": 0,
+"smooth": 0.9,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_paint1",
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 1,
+"base": "props/Paint1G_Albedo.jpg",
+"normal": "props/Paint1G_Normal.jpg",
+"mask": "props/Paint1G_MetallicOcculusionSmoothness.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_paint5",
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 0.5,
+"base": "props/Paint5G_Albedo.jpg",
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_metal",
+"tint": [
+0.85,
+0.85,
+0.85
+],
+"metal": 1,
+"smooth": 0.55,
+"base": "props/Metal_Albedo.jpg",
+"normal": "props/Metal_Normal.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_brush",
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 1,
+"base": "props/Paintbrush_Albedo.jpg",
+"normal": "props/Paintbrush_Normal.jpg",
+"mask": "props/Paintbrush_MetallicOcculusionSmoothness.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_conlight",
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 1,
+"base": "props/ConstructionLight_Albedo.jpg",
+"normal": null,
+"mask": "props/ConstructionLight_MetallicOcculusionSmoothness.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_bulb",
+"tint": [
+1,
+0.95,
+0.85
+],
+"metal": 0,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": [
+1,
+0.88,
+0.7,
+3
+],
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_plastic_worn",
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 1,
+"base": "props/PlasticRough_Albedo.jpg",
+"normal": "props/Plastic_Normal.jpg",
+"mask": "props/PlasticRough_MetallicOcculusionSmoothness.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_alu",
+"tint": [
+0.78,
+0.79,
+0.8
+],
+"metal": 1,
+"smooth": 0.6,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_plastic_ridges",
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 1,
+"base": "props/PlasticRidges_Albedo.jpg",
+"normal": "props/PlasticRidges_Normal.jpg",
+"mask": "props/PlasticRidges_MetallicOcculusionSmoothness.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_plastic_grey",
+"tint": [
+0.42,
+0.45,
+0.48
+],
+"metal": 0,
+"smooth": 0.4,
+"base": null,
+"normal": "props/Plastic_Normal.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_pallet",
+"tint": [
+0.7,
+0.58,
+0.44
+],
+"metal": 0,
+"smooth": 0.12,
+"base": "props/Plywood_Albedo.jpg",
+"normal": "props/Plywood_Normal.jpg",
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "p_steel",
+"tint": [
+0.6,
+0.6,
+0.6
+],
+"metal": 1,
+"smooth": 0.5,
+"base": null,
+"normal": null,
+"mask": null,
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "metal",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "drill_stanina",
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 1,
+"base": "props/drill_stanina.jpg",
+"normal": "props/drill_stanina_n.jpg",
+"mask": "props/drill_stanina_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "drill_korpus",
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 1,
+"base": "props/drill_korpus.jpg",
+"normal": "props/drill_korpus_n.jpg",
+"mask": "props/drill_korpus_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "drill_val",
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 1,
+"base": "props/drill_val.jpg",
+"normal": "props/drill_val_n.jpg",
+"mask": "props/drill_val_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "drill_spindle",
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 1,
+"base": "props/drill_spindle.jpg",
+"normal": "props/drill_spindle_n.jpg",
+"mask": "props/drill_spindle_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "drill_top",
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 1,
+"base": "props/drill_top.jpg",
+"normal": "props/drill_top_n.jpg",
+"mask": "props/drill_top_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "drill_motor",
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 1,
+"base": "props/drill_motor.jpg",
+"normal": "props/drill_motor_n.jpg",
+"mask": "props/drill_motor_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "drill_kabel",
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 1,
+"base": "props/drill_kabel.jpg",
+"normal": "props/drill_kabel_n.jpg",
+"mask": "props/drill_kabel_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+},
+{
+"name": "drill_kozhuh",
+"tint": [
+1,
+1,
+1
+],
+"metal": 0,
+"smooth": 1,
+"base": "props/drill_kozhuh.jpg",
+"normal": "props/drill_kozhuh_n.jpg",
+"mask": "props/drill_kozhuh_m.png",
+"tile": [
+1,
+1
+],
+"off": [
+0,
+0
+],
+"nscale": 1,
+"detail": "none",
+"dtile": 4,
+"emis": null,
+"emap": null,
+"mode": "opaque",
+"cut": 0.5,
+"two": false,
+"coat": 0
+}
+]
